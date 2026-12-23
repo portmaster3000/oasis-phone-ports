@@ -1,0 +1,516 @@
+# TEST folder hook list (Deadlocked session 3, 2026-11-30): function entries where the translated code calls the host (ps2/hooks.hpp).
+5FC2B8    # GAME SETTINGS page builder (Reignited rows, after)
+5FC100    # row move (replace)
+5FC180    # activate (replace when row >= 8)
+5FBF80    # highlight on
+5FC038    # highlight off
+5FBF60    # row enabled
+5FC1E8    # GAME SETTINGS per-frame input (Reignited rows: added once the page's widgets exist)
+5F7778    # the game's list add-item (OPTIONS: QUICK SAVE / QUICK LOAD before BACK)
+5F8B30    # QUIT's handler, shared by our two items (replace)
+# (2026-12-07, Deadlocked session) the same menu routines on other planets (each planet's overlay loads them elsewhere; read from RAM dumps by
+# MenuMap.java). The hooks act only when the loaded planet's table names the address (reignited_menu.cpp kLevelMenus), else they step aside.
+5ACAA8    # planet 2: builder
+5AC9D8    # planet 2: input
+5AC8F0    # planet 2: move
+5AC970    # planet 2: activate
+5AC770    # planet 2: highlight_off
+5AC828    # planet 2: highlight_on
+5AC750    # planet 2: row_enabled
+5A7F68    # planet 2: list_add
+5A9320    # planet 2: quit
+5AC7D0    # planet 4: builder
+5AC700    # planet 4: input
+5AC618    # planet 4: move
+5AC698    # planet 4: activate
+5AC498    # planet 4: highlight_off
+5AC550    # planet 4: highlight_on
+5AC478    # planet 4: row_enabled
+5A7C90    # planet 4: list_add
+5A9048    # planet 4: quit
+5D27F0    # planet 5: builder
+5D2720    # planet 5: input
+5D2638    # planet 5: move
+5D26B8    # planet 5: activate
+5D24B8    # planet 5: highlight_off
+5D2570    # planet 5: highlight_on
+5D2498    # planet 5: row_enabled
+5CDCB0    # planet 5: list_add
+5CF068    # planet 5: quit
+# VX-9 rifles (2026-12-07): every planet code image, D:/ratchet-port/vx9/mapimages.py
+47DE90    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+570620    # VX-9 Dreadzone Station (hub): text lookup
+582838    # VX-9 Dreadzone Station (hub): save image builder
+582988    # VX-9 Dreadzone Station (hub): save image copy
+631CE8    # VX-9 Dreadzone Station (hub): vendor row builder
+669250    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+670A50    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+671090    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+674D90    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+675148    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+6755F8    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+675AD0    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+676710    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+687528    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+687BC0    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+687E28    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+68C9A8    # VX-9 Dreadzone Station (hub): Vipers check / gun maker
+6BDFF0    # VX-9 Dreadzone Station (hub): level tables alias
+6BE050    # VX-9 Dreadzone Station (hub): level tables alias
+6BE4E8    # VX-9 Dreadzone Station (hub): level tables alias
+6BE5E8    # VX-9 Dreadzone Station (hub): weapon XP add
+6BF200    # VX-9 Dreadzone Station (hub): weaponGetDef
+6BF240    # VX-9 Dreadzone Station (hub): level tables alias
+6BF5D8    # VX-9 Dreadzone Station (hub): weapon level-up
+6C0740    # VX-9 Dreadzone Station (hub): level tables alias
+4769E8    # VX-9 Sarathos: Vipers check / gun maker
+523100    # VX-9 Sarathos: text lookup
+535318    # VX-9 Sarathos: save image builder
+535468    # VX-9 Sarathos: save image copy
+5E1AC0    # VX-9 Sarathos: vendor row builder
+6190D0    # VX-9 Sarathos: Vipers check / gun maker
+6208D0    # VX-9 Sarathos: Vipers check / gun maker
+620F10    # VX-9 Sarathos: Vipers check / gun maker
+624C10    # VX-9 Sarathos: Vipers check / gun maker
+624FC8    # VX-9 Sarathos: Vipers check / gun maker
+625478    # VX-9 Sarathos: Vipers check / gun maker
+625950    # VX-9 Sarathos: Vipers check / gun maker
+626590    # VX-9 Sarathos: Vipers check / gun maker
+6373A8    # VX-9 Sarathos: Vipers check / gun maker
+637A40    # VX-9 Sarathos: Vipers check / gun maker
+637CA8    # VX-9 Sarathos: Vipers check / gun maker
+63C7B8    # VX-9 Sarathos: Vipers check / gun maker
+66DFB8    # VX-9 Sarathos: level tables alias
+66E018    # VX-9 Sarathos: level tables alias
+66E4B0    # VX-9 Sarathos: level tables alias
+66E5B0    # VX-9 Sarathos: weapon XP add
+66F1C8    # VX-9 Sarathos: weaponGetDef
+66F208    # VX-9 Sarathos: level tables alias
+66F5A0    # VX-9 Sarathos: weapon level-up
+670708    # VX-9 Sarathos: level tables alias
+4B0B00    # VX-9 Kronos: Vipers check / gun maker
+5475F8    # VX-9 Kronos: text lookup
+559810    # VX-9 Kronos: save image builder
+559960    # VX-9 Kronos: save image copy
+6082A8    # VX-9 Kronos: vendor row builder
+63F8A0    # VX-9 Kronos: Vipers check / gun maker
+6470A0    # VX-9 Kronos: Vipers check / gun maker
+6476E0    # VX-9 Kronos: Vipers check / gun maker
+64B3E0    # VX-9 Kronos: Vipers check / gun maker
+64B798    # VX-9 Kronos: Vipers check / gun maker
+64BC48    # VX-9 Kronos: Vipers check / gun maker
+64C120    # VX-9 Kronos: Vipers check / gun maker
+64CD60    # VX-9 Kronos: Vipers check / gun maker
+65DB78    # VX-9 Kronos: Vipers check / gun maker
+65E210    # VX-9 Kronos: Vipers check / gun maker
+65E478    # VX-9 Kronos: Vipers check / gun maker
+662F88    # VX-9 Kronos: Vipers check / gun maker
+694788    # VX-9 Kronos: level tables alias
+6947E8    # VX-9 Kronos: level tables alias
+694C80    # VX-9 Kronos: level tables alias
+694D80    # VX-9 Kronos: weapon XP add
+695998    # VX-9 Kronos: weaponGetDef
+6959D8    # VX-9 Kronos: level tables alias
+695D70    # VX-9 Kronos: weapon level-up
+696ED8    # VX-9 Kronos: level tables alias
+4E4180    # VX-9 image 003A1580_506C17C3: text lookup
+4F4020    # VX-9 image 003A1580_506C17C3: save image builder
+4F4170    # VX-9 image 003A1580_506C17C3: save image copy
+599F18    # VX-9 image 003A1580_506C17C3: vendor row builder
+5D0EE0    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5D86E0    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5D8D20    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5DCA20    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5DCDD8    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5DD288    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5DD760    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5DE3A0    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5EF1B8    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5EF850    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5EFAB8    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+5F4720    # VX-9 image 003A1580_506C17C3: Vipers check / gun maker
+626D38    # VX-9 image 003A1580_506C17C3: level tables alias
+626D98    # VX-9 image 003A1580_506C17C3: level tables alias
+627230    # VX-9 image 003A1580_506C17C3: level tables alias
+627330    # VX-9 image 003A1580_506C17C3: weapon XP add
+627F48    # VX-9 image 003A1580_506C17C3: weaponGetDef
+627F88    # VX-9 image 003A1580_506C17C3: level tables alias
+628320    # VX-9 image 003A1580_506C17C3: weapon level-up
+629488    # VX-9 image 003A1580_506C17C3: level tables alias
+476DE0    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+51BD40    # VX-9 image 003BE500_1CC95192: text lookup
+52DF58    # VX-9 image 003BE500_1CC95192: save image builder
+52E0A8    # VX-9 image 003BE500_1CC95192: save image copy
+5DC6A0    # VX-9 image 003BE500_1CC95192: vendor row builder
+613B88    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+61B388    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+61B9C8    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+61F6C8    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+61FA80    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+61FF30    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+620408    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+621048    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+631E60    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+6324F8    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+632760    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+637270    # VX-9 image 003BE500_1CC95192: Vipers check / gun maker
+668A70    # VX-9 image 003BE500_1CC95192: level tables alias
+668AD0    # VX-9 image 003BE500_1CC95192: level tables alias
+668F68    # VX-9 image 003BE500_1CC95192: level tables alias
+669068    # VX-9 image 003BE500_1CC95192: weapon XP add
+669C80    # VX-9 image 003BE500_1CC95192: weaponGetDef
+669CC0    # VX-9 image 003BE500_1CC95192: level tables alias
+66A058    # VX-9 image 003BE500_1CC95192: weapon level-up
+66B1C0    # VX-9 image 003BE500_1CC95192: level tables alias
+490B58    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+51AD90    # VX-9 image 003BEF00_A96F48B7: text lookup
+52CFA8    # VX-9 image 003BEF00_A96F48B7: save image builder
+52D0F8    # VX-9 image 003BEF00_A96F48B7: save image copy
+5DA398    # VX-9 image 003BEF00_A96F48B7: vendor row builder
+6118D0    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+619710    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+61D410    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+61D7C8    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+61DC78    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+61E150    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+61ED90    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+62FBA8    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+630240    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+6304A8    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+634FB8    # VX-9 image 003BEF00_A96F48B7: Vipers check / gun maker
+666600    # VX-9 image 003BEF00_A96F48B7: level tables alias
+666660    # VX-9 image 003BEF00_A96F48B7: level tables alias
+666AF8    # VX-9 image 003BEF00_A96F48B7: level tables alias
+666BF8    # VX-9 image 003BEF00_A96F48B7: weapon XP add
+667810    # VX-9 image 003BEF00_A96F48B7: weaponGetDef
+667850    # VX-9 image 003BEF00_A96F48B7: level tables alias
+667BE8    # VX-9 image 003BEF00_A96F48B7: weapon level-up
+668D50    # VX-9 image 003BEF00_A96F48B7: level tables alias
+4793A8    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+523F98    # VX-9 image 003BF200_F9953274: text lookup
+5361B0    # VX-9 image 003BF200_F9953274: save image builder
+536300    # VX-9 image 003BF200_F9953274: save image copy
+5E4C80    # VX-9 image 003BF200_F9953274: vendor row builder
+61C1A8    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+6239A8    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+623FE8    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+627CE8    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+6280A0    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+628550    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+628A28    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+629668    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+63A480    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+63AB18    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+63AD80    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+63F890    # VX-9 image 003BF200_F9953274: Vipers check / gun maker
+6714B8    # VX-9 image 003BF200_F9953274: level tables alias
+671518    # VX-9 image 003BF200_F9953274: level tables alias
+6719B0    # VX-9 image 003BF200_F9953274: level tables alias
+671AB0    # VX-9 image 003BF200_F9953274: weapon XP add
+6726C8    # VX-9 image 003BF200_F9953274: weaponGetDef
+672708    # VX-9 image 003BF200_F9953274: level tables alias
+672AA0    # VX-9 image 003BF200_F9953274: weapon level-up
+673C08    # VX-9 image 003BF200_F9953274: level tables alias
+4788D8    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+50C820    # VX-9 image 003BF300_A9AACC32: text lookup
+51EA38    # VX-9 image 003BF300_A9AACC32: save image builder
+51EB88    # VX-9 image 003BF300_A9AACC32: save image copy
+5CD608    # VX-9 image 003BF300_A9AACC32: vendor row builder
+604958    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+60C158    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+60C798    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+610498    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+610850    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+610D00    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+6111D8    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+611E18    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+622C30    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+6232C8    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+623530    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+628040    # VX-9 image 003BF300_A9AACC32: Vipers check / gun maker
+6595E8    # VX-9 image 003BF300_A9AACC32: level tables alias
+659648    # VX-9 image 003BF300_A9AACC32: level tables alias
+659AE0    # VX-9 image 003BF300_A9AACC32: level tables alias
+659BE0    # VX-9 image 003BF300_A9AACC32: weapon XP add
+65A7F8    # VX-9 image 003BF300_A9AACC32: weaponGetDef
+65A838    # VX-9 image 003BF300_A9AACC32: level tables alias
+65ABD0    # VX-9 image 003BF300_A9AACC32: weapon level-up
+65BD38    # VX-9 image 003BF300_A9AACC32: level tables alias
+474AA8    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+522D48    # VX-9 image 003BFF80_0DBD8743: text lookup
+534F60    # VX-9 image 003BFF80_0DBD8743: save image builder
+5350B0    # VX-9 image 003BFF80_0DBD8743: save image copy
+5E1D98    # VX-9 image 003BFF80_0DBD8743: vendor row builder
+619240    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+620A40    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+621080    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+624D80    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+625138    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+6255E8    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+625AC0    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+626700    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+637518    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+637BB0    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+637E18    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+63C928    # VX-9 image 003BFF80_0DBD8743: Vipers check / gun maker
+66DF70    # VX-9 image 003BFF80_0DBD8743: level tables alias
+66DFD0    # VX-9 image 003BFF80_0DBD8743: level tables alias
+66E468    # VX-9 image 003BFF80_0DBD8743: level tables alias
+66E568    # VX-9 image 003BFF80_0DBD8743: weapon XP add
+66F180    # VX-9 image 003BFF80_0DBD8743: weaponGetDef
+66F1C0    # VX-9 image 003BFF80_0DBD8743: level tables alias
+66F558    # VX-9 image 003BFF80_0DBD8743: weapon level-up
+6706C0    # VX-9 image 003BFF80_0DBD8743: level tables alias
+4994C8    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+5353D0    # VX-9 image 003C0500_F73F851B: text lookup
+5475E8    # VX-9 image 003C0500_F73F851B: save image builder
+547738    # VX-9 image 003C0500_F73F851B: save image copy
+5F5B40    # VX-9 image 003C0500_F73F851B: vendor row builder
+62D0D0    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+6348D0    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+634F10    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+638C10    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+638FC8    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+639478    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+639950    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+63A590    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+64B3A8    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+64BA40    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+64BCA8    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+6507B8    # VX-9 image 003C0500_F73F851B: Vipers check / gun maker
+682338    # VX-9 image 003C0500_F73F851B: level tables alias
+682398    # VX-9 image 003C0500_F73F851B: level tables alias
+682830    # VX-9 image 003C0500_F73F851B: level tables alias
+682930    # VX-9 image 003C0500_F73F851B: weapon XP add
+683548    # VX-9 image 003C0500_F73F851B: weaponGetDef
+683588    # VX-9 image 003C0500_F73F851B: level tables alias
+683920    # VX-9 image 003C0500_F73F851B: weapon level-up
+684A88    # VX-9 image 003C0500_F73F851B: level tables alias
+47D5E8    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+52ED90    # VX-9 image 003C0580_CCDB163A: text lookup
+540FA8    # VX-9 image 003C0580_CCDB163A: save image builder
+5410F8    # VX-9 image 003C0580_CCDB163A: save image copy
+5EF5F8    # VX-9 image 003C0580_CCDB163A: vendor row builder
+626AE0    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+62E2E0    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+62E920    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+632620    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+6329D8    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+632E88    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+633360    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+633FA0    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+644DB8    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+645450    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+6456B8    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+64A1C8    # VX-9 image 003C0580_CCDB163A: Vipers check / gun maker
+67B810    # VX-9 image 003C0580_CCDB163A: level tables alias
+67B870    # VX-9 image 003C0580_CCDB163A: level tables alias
+67BD08    # VX-9 image 003C0580_CCDB163A: level tables alias
+67BE08    # VX-9 image 003C0580_CCDB163A: weapon XP add
+67CA20    # VX-9 image 003C0580_CCDB163A: weaponGetDef
+67CA60    # VX-9 image 003C0580_CCDB163A: level tables alias
+67CDF8    # VX-9 image 003C0580_CCDB163A: weapon level-up
+67DF60    # VX-9 image 003C0580_CCDB163A: level tables alias
+467BE0    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+52E0D8    # VX-9 image 003C0A00_305A8BB1: text lookup
+5402F0    # VX-9 image 003C0A00_305A8BB1: save image builder
+540440    # VX-9 image 003C0A00_305A8BB1: save image copy
+5EF8B8    # VX-9 image 003C0A00_305A8BB1: vendor row builder
+626DA0    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+62E5A0    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+62EBE0    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+6328E0    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+632C98    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+633148    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+633620    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+634260    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+645078    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+645710    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+645978    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+64A488    # VX-9 image 003C0A00_305A8BB1: Vipers check / gun maker
+67BC88    # VX-9 image 003C0A00_305A8BB1: level tables alias
+67BCE8    # VX-9 image 003C0A00_305A8BB1: level tables alias
+67C180    # VX-9 image 003C0A00_305A8BB1: level tables alias
+67C280    # VX-9 image 003C0A00_305A8BB1: weapon XP add
+67CE98    # VX-9 image 003C0A00_305A8BB1: weaponGetDef
+67CED8    # VX-9 image 003C0A00_305A8BB1: level tables alias
+67D270    # VX-9 image 003C0A00_305A8BB1: weapon level-up
+67E3D8    # VX-9 image 003C0A00_305A8BB1: level tables alias
+4793F8    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+53FB50    # VX-9 image 003C4C00_D00F338E: text lookup
+551D68    # VX-9 image 003C4C00_D00F338E: save image builder
+551EB8    # VX-9 image 003C4C00_D00F338E: save image copy
+5FFEF8    # VX-9 image 003C4C00_D00F338E: vendor row builder
+637430    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+63EC30    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+63F270    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+642F70    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+643328    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+6437D8    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+643CB0    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+6448F0    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+655708    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+655DA0    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+656008    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+65AB18    # VX-9 image 003C4C00_D00F338E: Vipers check / gun maker
+68C160    # VX-9 image 003C4C00_D00F338E: level tables alias
+68C1C0    # VX-9 image 003C4C00_D00F338E: level tables alias
+68C658    # VX-9 image 003C4C00_D00F338E: level tables alias
+68C758    # VX-9 image 003C4C00_D00F338E: weapon XP add
+68D370    # VX-9 image 003C4C00_D00F338E: weaponGetDef
+68D3B0    # VX-9 image 003C4C00_D00F338E: level tables alias
+68D748    # VX-9 image 003C4C00_D00F338E: weapon level-up
+68E8B0    # VX-9 image 003C4C00_D00F338E: level tables alias
+5C9F50    # VX-9 image 004EEF00_3E4C76B5: text lookup
+5D9C98    # VX-9 image 004EEF00_3E4C76B5: save image builder
+5D9DE8    # VX-9 image 004EEF00_3E4C76B5: save image copy
+6778C8    # VX-9 image 004EEF00_3E4C76B5: vendor row builder
+6AC790    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B3F90    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B45D0    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B82D0    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B8688    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B8B38    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B9010    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6B9C50    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6CA818    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6CAEB0    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6CB118    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6CFC28    # VX-9 image 004EEF00_3E4C76B5: Vipers check / gun maker
+6FF480    # VX-9 image 004EEF00_3E4C76B5: level tables alias
+6FF4E0    # VX-9 image 004EEF00_3E4C76B5: level tables alias
+6FF978    # VX-9 image 004EEF00_3E4C76B5: level tables alias
+6FFA78    # VX-9 image 004EEF00_3E4C76B5: weapon XP add
+700690    # VX-9 image 004EEF00_3E4C76B5: weaponGetDef
+7006D0    # VX-9 image 004EEF00_3E4C76B5: level tables alias
+700A68    # VX-9 image 004EEF00_3E4C76B5: weapon level-up
+701BD0    # VX-9 image 004EEF00_3E4C76B5: level tables alias
+
+# (2026-12-10) the rest of the planets and the front end (GenMenus.java)
+4BA958    # front end: builder
+4BA888    # front end: input
+4BA7A0    # front end: move
+4BA820    # front end: activate
+4BA620    # front end: highlight_off
+4BA6D8    # front end: highlight_on
+4BA600    # front end: row_enabled
+4B5E18    # front end: list_add
+4B71D0    # front end: quit
+5A6BE8    # planet 11: builder
+5A6B18    # planet 11: input
+5A6A30    # planet 11: move
+5A6AB0    # planet 11: activate
+5A68B0    # planet 11: highlight_off
+5A6968    # planet 11: highlight_on
+5A6890    # planet 11: row_enabled
+5A20A8    # planet 11: list_add
+5A3460    # planet 11: quit
+5C0110    # planet 13: builder
+5C0040    # planet 13: input
+5BFF58    # planet 13: move
+5BFFD8    # planet 13: activate
+5BFDD8    # planet 13: highlight_off
+5BFE90    # planet 13: highlight_on
+5BFDB8    # planet 13: row_enabled
+5BB5D0    # planet 13: list_add
+5BC988    # planet 13: quit
+5BA1F8    # planet 14: builder
+5BA128    # planet 14: input
+5BA040    # planet 14: move
+5BA0C0    # planet 14: activate
+5B9EC0    # planet 14: highlight_off
+5B9F78    # planet 14: highlight_on
+5B9EA0    # planet 14: row_enabled
+5B56B8    # planet 14: list_add
+5B6A70    # planet 14: quit
+5A4CB0    # planet 6: builder
+5A4BE0    # planet 6: input
+5A4AF8    # planet 6: move
+5A4B78    # planet 6: activate
+5A4978    # planet 6: highlight_off
+5A4A30    # planet 6: highlight_on
+5A4958    # planet 6: row_enabled
+5A0170    # planet 6: list_add
+5A1528    # planet 6: quit
+5AF250    # planet 8: builder
+5AF180    # planet 8: input
+5AF098    # planet 8: move
+5AF118    # planet 8: activate
+5AEF18    # planet 8: highlight_off
+5AEFD0    # planet 8: highlight_on
+5AEEF8    # planet 8: row_enabled
+5AA710    # planet 8: list_add
+5ABAC8    # planet 8: quit
+597F48    # planet 7: builder
+597E78    # planet 7: input
+597D90    # planet 7: move
+597E10    # planet 7: activate
+597C10    # planet 7: highlight_off
+597CC8    # planet 7: highlight_on
+597BF0    # planet 7: row_enabled
+593408    # planet 7: list_add
+5947C0    # planet 7: quit
+5B9BC8    # planet 10: builder
+5B9AF8    # planet 10: input
+5B9A10    # planet 10: move
+5B9A90    # planet 10: activate
+5B9890    # planet 10: highlight_off
+5B9948    # planet 10: highlight_on
+5B9870    # planet 10: row_enabled
+5B5088    # planet 10: list_add
+5B6440    # planet 10: quit
+5CA4C8    # planet 15: builder
+5CA3F8    # planet 15: input
+5CA310    # planet 15: move
+5CA390    # planet 15: activate
+5CA190    # planet 15: highlight_off
+5CA248    # planet 15: highlight_on
+5CA170    # planet 15: row_enabled
+5C5988    # planet 15: list_add
+5C6D40    # planet 15: quit
+
+467A10    # VX-9 (save): save image copy, front end
+467AA8    # VX-9 (save): save walker, front end
+468BE0    # VX-9 (save): save image copy, front end
+468C78    # VX-9 (save): save walker, front end
+4F4208    # VX-9 (save): save walker, tag 100
+51EC20    # VX-9 (save): save walker, tag 104
+52D190    # VX-9 (save): save walker, tag 102
+52E140    # VX-9 (save): save walker, tag 101
+535148    # VX-9 (save): save walker, tag 105
+535500    # VX-9 (save): save walker, tag 4
+536398    # VX-9 (save): save walker, tag 103
+5404D8    # VX-9 (save): save walker, tag 108
+541190    # VX-9 (save): save walker, tag 107
+5477D0    # VX-9 (save): save walker, tag 106
+551F50    # VX-9 (save): save walker, tag 109
+5599F8    # VX-9 (save): save walker, tag 5
+582A20    # VX-9 (save): save walker, tag 1
+5D9E80    # VX-9 (save): save walker, tag 110
+# (2026-12-11) the way out of a mission on the pause page (reignited_menu.cpp THE WAY OUT): list done = list add + 58, quit's answer = quit - 48
+5F77D0    # : list done
+5F8AE8    # : quit answer
+5A7FC0    # planet 2: list done
+5A92D8    # planet 2: quit answer
+5A7CE8    # planet 4: list done
+5A9000    # planet 4: quit answer
+5CDD08    # planet 5: list done
+5CF020    # planet 5: quit answer
+4B5E70    # front end: list done
+4B7188    # front end: quit answer
+5A2100    # planet 11: list done
+5A3418    # planet 11: quit answer
+5BB628    # planet 13: list done
+5BC940    # planet 13: quit answer
+5B5710    # planet 14: list done
+5B6A28    # planet 14: quit answer
+5A01C8    # planet 6: list done
+5A14E0    # planet 6: quit answer
+5AA768    # planet 8: list done
+5ABA80    # planet 8: quit answer
+593460    # planet 7: list done
+594778    # planet 7: quit answer
+5B50E0    # planet 10: list done
+5B63F8    # planet 10: quit answer
+5C59E0    # planet 15: list done
+5C6CF8    # planet 15: quit answer

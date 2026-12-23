@@ -1,0 +1,48 @@
+chain at disc byte 0x4A2BBDD8 (sector 607607): 6 sections, code 003F0D80_B1650CA6, 1389 KiB, 1932 pointers into it
+chain at disc byte 0x9631D080 (sector 1230394): 8 sections, code 004EEF00_3E4C76B5, 2620 KiB, 3687 pointers into it
+chain at disc byte 0x96F4A298 (sector 1236628): 6 sections, code 003C7C80_A1A4B144, 3066 KiB, 3400 pointers into it
+chain at disc byte 0x9EAB3178 (sector 1299814): 6 sections, code 003BFF80_0DBD8743, 2777 KiB, 2859 pointers into it
+chain at disc byte 0xA0FD0D18 (sector 1318817): 6 sections, code 003BF200_D310E825, 2781 KiB, 2851 pointers into it
+chain at disc byte 0xA3119D90 (sector 1335859): 6 sections, code 003C1780_BB635F4E, 2925 KiB, 3104 pointers into it
+chain at disc byte 0xA600B260 (sector 1359894): 6 sections, code 003BEF00_A96F48B7, 2751 KiB, 2886 pointers into it
+chain at disc byte 0xA858CBC8 (sector 1379097): 6 sections, code 003BF300_A9AACC32, 2698 KiB, 2755 pointers into it
+chain at disc byte 0xAA70D510 (sector 1396250): 6 sections, code 003BF200_F9953274, 2794 KiB, 2964 pointers into it
+chain at disc byte 0xACC85CA8 (sector 1415435): 6 sections, code 003C0580_CCDB163A, 2830 KiB, 2957 pointers into it
+chain at disc byte 0xAEC33FD8 (sector 1431655): 6 sections, code 003BE500_1CC95192, 2763 KiB, 2809 pointers into it
+chain at disc byte 0xB07545B8 (sector 1445544): 6 sections, code 003C0500_F73F851B, 2857 KiB, 3049 pointers into it
+chain at disc byte 0xB2D7E0F8 (sector 1465084): 6 sections, code 003C0A00_305A8BB1, 2830 KiB, 2922 pointers into it
+chain at disc byte 0xB4E58138 (sector 1481904): 6 sections, code 003C4C00_D00F338E, 2879 KiB, 2990 pointers into it
+chain at disc byte 0xB6FDB298 (sector 1499062): 6 sections, code 003C7C80_A1A4B144 (same as before)
+chain at disc byte 0xBE228178 (sector 1557584): 6 sections, code 003BFF80_0DBD8743 (same as before)
+chain at disc byte 0xC062DD18 (sector 1576027): 6 sections, code 003BF200_D310E825 (same as before)
+chain at disc byte 0xC272C590 (sector 1592920): 6 sections, code 003C1780_BB635F4E (same as before)
+chain at disc byte 0xC55D5260 (sector 1616810): 6 sections, code 003BEF00_A96F48B7 (same as before)
+chain at disc byte 0xC7B1ABC8 (sector 1635893): 6 sections, code 003BF300_A9AACC32 (same as before)
+chain at disc byte 0xC9C7A510 (sector 1652980): 6 sections, code 003BF200_F9953274 (same as before)
+chain at disc byte 0xCC13CCA8 (sector 1671801): 6 sections, code 003C0580_CCDB163A (same as before)
+chain at disc byte 0xCE0847D8 (sector 1687816): 6 sections, code 003BE500_1CC95192 (same as before)
+chain at disc byte 0xCFB6C5B8 (sector 1701592): 6 sections, code 003C0500_F73F851B (same as before)
+chain at disc byte 0xD21238F8 (sector 1720903): 6 sections, code 003C0A00_305A8BB1 (same as before)
+chain at disc byte 0xD41CB938 (sector 1737623): 6 sections, code 003C4C00_D00F338E (same as before)
+chain at disc byte 0xD6314238 (sector 1754664): 6 sections, code 003A1580_506C17C3, 2614 KiB, 2527 pointers into it
+chain at disc byte 0xD77DB238 (sector 1765302): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xD8A22238 (sector 1774660): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xD9B3CA38 (sector 1783417): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xDACEE238 (sector 1792476): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xDBE24A38 (sector 1801289): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xDCED7A38 (sector 1809839): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xDDF78A38 (sector 1818353): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xDF16EA38 (sector 1827549): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE01FC238 (sector 1836024): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE13D1A38 (sector 1845155): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE2598238 (sector 1854256): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE3708A38 (sector 1863185): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE494A238 (sector 1872532): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE5B02A38 (sector 1881605): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE6CA2238 (sector 1890628): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE7D6C238 (sector 1899224): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE8DFD238 (sector 1907706): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xE9EB5A38 (sector 1916267): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xEAFE7A38 (sector 1925071): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xEC075238 (sector 1933546): 6 sections, code 003A1580_506C17C3 (same as before)
+chain at disc byte 0xED207A38 (sector 1942543): 6 sections, code 003A1580_506C17C3 (same as before)

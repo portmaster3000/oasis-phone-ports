@@ -1,0 +1,12 @@
+*.so
+*.a
+*.iso
+*.ps2
+*.mp4
+*.wav
+*.png
+*.jpg
+*.state
+*.jks
+local.properties
+build/

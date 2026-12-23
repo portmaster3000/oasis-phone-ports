@@ -1,0 +1,25 @@
+# Deadlocked scene select (runtime/src/system.cpp apply_scene). Found 2026-12-02 from the game's own code (D:\ratchet-port\scene-study.md):
+# request routine 0x60C178 writes the level to load at 0x222B80 and sets the change flag gp-29043 = 0x21E80C (gp 0x22597F);
+# the loader copies 0x222B80 into the level id 0x21DE10 (libdl, MIT: ACTIVE_LEVEL_ID). Each id below was asked for from the tutorial
+# (level10200.state) and arrived (travel scene with the planet's name, then its challenge screen): cmp\scn1-<id>. 3, 9, 12 are no
+# level (3 crashed: missing code). Story ids = the multiplayer map ids - 40.
+request 222B80
+flag 21E80C
+level 21DE10
+scene 1 DreadZone Station
+scene 2 Catacrom Four
+scene 4 Sarathos
+scene 5 Kronos
+scene 6 Shaar
+scene 7 The Valix Belt
+scene 8 Orxon
+scene 10 Planet Torval
+scene 11 Stygia
+scene 13 Maraxus
+scene 14 Ghost Station
+scene 15 DreadZone Station Interior
+# (2026-12-07) per planet: at <level id> <request hex> <flag hex> (each planet's own copy of the variables; read from its code by MenuMap.java). A jump is done only on a planet listed here.
+at 1 222B80 21E80C
+at 2 222600 21E6DC
+at 4 222580 21E67C
+at 5 222980 21E67C

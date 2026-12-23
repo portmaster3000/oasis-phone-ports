@@ -1,0 +1,77 @@
+== Simpsons, The - Hit & Run (USA).iso    2054 MB | files 22    2054 MB | one-byte blocks    1024 MB | repeated blocks       0 MB | could go    1024 MB
+        1024 MB 1GB.000
+         567 MB ART.RCF
+         249 MB MUSIC.RCF
+         152 MB DIALOG.RCF
+          28 MB AMBIENCE.RCF
+          17 MB SOUNDFX.RCF
+           6 MB NIS.RCF
+           6 MB CARSOUND.RCF
+== Shadow of the Colossus (USA).iso    2569 MB | files 19    2549 MB | one-byte blocks      21 MB | repeated blocks      96 MB | could go     117 MB
+        2544 MB NICO.DAT
+           2 MB GAMECORE.XFF
+           2 MB MANAGER.XFF
+           0 MB KERNEL.XFF
+           0 MB IOPRP300.IMG
+           0 MB SCUS_974.72
+           0 MB MODULES2/MCMAN.IRX
+           0 MB MODULES/USBD.IRX
+== Sly 3 - Honor Among Thieves (USA).iso    3389 MB | files 4    3334 MB | one-byte blocks      55 MB | repeated blocks     456 MB | could go     511 MB
+        3331 MB SLY3.WAD
+           3 MB SCUS_974.64
+           0 MB IOPRP300.IMG
+           0 MB SYSTEM.CNF
+== Okami (USA).iso    3784 MB | files 8    3764 MB | one-byte blocks      29 MB | repeated blocks       8 MB | could go      37 MB
+        2048 MB _DATA0.AFS
+        1711 MB _DATA1.AFS
+           4 MB SLUS_211.15
+           0 MB MODULES/IRX.IMS
+           0 MB MODULES/IOPRP300.IMG
+           0 MB WOLVES_U.FST
+           0 MB SYSTEM.CNF
+           0 MB 0FLISTDV.DIR
+== Grand Theft Auto III (USA, Canada).iso    4426 MB | files 366    2453 MB | one-byte blocks    1972 MB | repeated blocks     171 MB | could go    2143 MB
+         116 MB MODELS/GTA3_9.IMG
+         116 MB MODELS/GTA3_8.IMG
+         116 MB MODELS/GTA3_7.IMG
+         116 MB MODELS/GTA3_6.IMG
+         116 MB MODELS/GTA3_5.IMG
+         116 MB MODELS/GTA3_4.IMG
+         116 MB MODELS/GTA3_3.IMG
+         116 MB MODELS/GTA3_2.IMG
+== Harry Potter and the Order of the Phoenix (USA).iso    4434 MB | files 15    4413 MB | one-byte blocks    1765 MB | repeated blocks      24 MB | could go    1789 MB
+        1745 MB HPAD.BIN
+        1020 MB MOVIES.BIG
+         802 MB MOVIES2.BIG
+         707 MB DATA.BIG
+         134 MB MUSIC.BIG
+           5 MB SLUS_216.19
+           0 MB IOPRP300.IMG
+           0 MB MODULES/MCMAN.IRX
+== God of War (USA).iso    8128 MB | files 15    4063 MB | one-byte blocks       1 MB | repeated blocks      28 MB | could go      29 MB
+        4061 MB PART1.PAK
+           2 MB SCUS_973.99
+           0 MB IOPRP300.IMG
+           0 MB 989NOMID.IRX
+           0 MB SMPD_IOP.IRX
+           0 MB GODOFWAR.TOC
+           0 MB LIBSD.IRX
+           0 MB MC2_D.IRX
+== Harry Potter and the Prisoner of Azkaban (USA).iso    2187 MB | files 32    2187 MB | one-byte blocks       0 MB | repeated blocks       0 MB | could go       1 MB
+         778 MB BIG/PACKAGES.BIG
+         768 MB BIG/AUDIO.BIG
+         217 MB BIG/MOVIE.BIG
+         178 MB BIG/ENGLISH.BIG
+         143 MB EYETOY/EYETOY.BIG
+          77 MB BIG/MISC.BIG
+          18 MB BIG/GUI.BIG
+           4 MB SLUS_209.26
+== Kingdom Hearts (USA).iso    2900 MB | files 12       4 MB | one-byte blocks       1 MB | repeated blocks       2 MB | could go       3 MB
+           4 MB SLUS_203.70
+           0 MB IOPRP250.IMG
+           0 MB MCMAN.IRX
+           0 MB LIBSSL.IRX
+           0 MB KINGDOM.IDX
+           0 MB LIBSD.IRX
+           0 MB DBCMAN.IRX
+           0 MB DS2O.IRX

@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8">
+<!-- OUR OWN app icons (drawn here, nothing from the games) for the five later ports. icon2.html?g=sotc|okami|gta3|simpsons|hp5 at 512x512. -->
+<style>html,body{margin:0;background:#000;overflow:hidden}#i{width:512px;height:512px;position:relative;overflow:hidden}
+#i b,#i i,#i u{position:absolute;display:block}
+.sotc{background:linear-gradient(180deg,#cfd3c6,#8d927f 55%,#4a4d40)}
+.sotc b{left:176px;top:70px;width:160px;height:400px;background:linear-gradient(90deg,#3b3d33,#5c5f50 50%,#2c2e26);clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
+.sotc i{left:206px;top:150px;width:100px;height:36px;background:#9fe8ff;box-shadow:0 0 40px 14px #9fe8ff;border-radius:50%}
+.sotc u{left:0;right:0;bottom:0;height:70px;background:#2a2c24}
+.okami{background:#efe6cf}
+.okami b{left:86px;top:86px;width:340px;height:340px;border-radius:50%;background:#c81e1e;box-shadow:0 0 0 14px #efe6cf,0 0 0 26px #1a1a1a}
+.okami i{left:60px;top:330px;width:400px;height:60px;background:#1a1a1a;border-radius:60% 40% 50% 50%;transform:rotate(-14deg)}
+.okami u{left:150px;top:160px;width:210px;height:26px;background:#efe6cf;border-radius:50%;transform:rotate(-14deg);opacity:.85}
+.gta3{background:#0c0c0c}
+.gta3 b{left:0;right:0;top:120px;text-align:center;font:900 300px/270px Impact,"Arial Black",sans-serif;color:#fff;letter-spacing:-6px}
+.gta3 i{left:60px;right:60px;top:56px;height:16px;background:#e0a21a}.gta3 u{left:60px;right:60px;bottom:56px;height:16px;background:#e0a21a}
+.simpsons{background:radial-gradient(circle at 50% 45%,#6ec6ff,#2a7fd6)}
+.simpsons b{left:96px;top:96px;width:320px;height:320px;border-radius:50%;background:#f7b6d2;box-shadow:inset 0 -24px 0 #e58fb7,0 14px 0 rgba(0,0,0,.25)}
+.simpsons i{left:206px;top:206px;width:100px;height:100px;border-radius:50%;background:#2a7fd6;box-shadow:inset 0 10px 0 rgba(0,0,0,.2)}
+.simpsons u{left:150px;top:130px;width:26px;height:10px;background:#ffe14a;border-radius:5px;transform:rotate(30deg);box-shadow:150px 20px 0 #6fe07a,60px -14px 0 #fff,180px 120px 0 #ffe14a,20px 190px 0 #6fe07a}
+.hp5{background:radial-gradient(circle at 50% 40%,#2b3a55,#0b1020)}
+.hp5 b{left:0;right:0;top:92px;text-align:center;font:bold 330px/330px Georgia,serif;color:#d9c27a;text-shadow:0 8px 0 #2a2110,0 0 40px #89a4ff}
+.hp5 i{left:150px;top:250px;width:230px;height:10px;background:#c9d6ff;transform:rotate(-38deg);box-shadow:0 0 22px 6px #89a4ff;border-radius:5px}
+</style><div id="i"></div><script>const g=new URLSearchParams(location.search).get('g'),i=document.getElementById('i');i.className=g;
+i.innerHTML='<b>'+({gta3:'III',hp5:'5'}[g]||'')+'</b><i></i><u></u>';</script>

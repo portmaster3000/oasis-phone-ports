@@ -1,0 +1,38 @@
+# (2026-12-09) the page drawer's pages (ui_swap 'page:' screens): name, signature (none: known by list 0's rows), game art hidden while OUR page is drawn (the pause page's swept menu art, without the screen copy 3bcfaa50 = the scene behind), rows: as the game's list 0 holds them (UI-SWAP-STATE.md, proven test136). Hidden ONLY while the page drawer is on (PS2_PAGE_DRAWER=1).
+page:pause		*,!3bcfaa50e24e4e1f	rows:WEAPONS|CHALLENGES|PLANETS|EQUIPMENT|HELP|OPTIONS|EXTRAS|BACK
+page:extras		*,!3bcfaa50e24e4e1f	rows:SKILL POINTS|LEADERBOARD|STATS|CHEATS|SKINS|MEDIA|BACK
+page:media		*,!3bcfaa50e24e4e1f	rows:CINEMATICS|ROBOT CUTAWAYS|CONCEPT ART|CHARACTER EPILOGUES|CREDITS|BACK
+page:options		*,!3bcfaa50e24e4e1f	rows:CONTROL OPTIONS|GAME SETTINGS|SAVE|LOAD|QUIT|QUICK SAVE|QUICK LOAD|BACK
+page:weapons		*	id:4
+page:help		*,!3bcfaa50e24e4e1f	rows:HELP LOG|MOVES|BACK
+page:equipment		*	id:5
+page:challenges		*	id:14
+page:helplog		*	id:18
+page:moves		*	id:19
+page:planets		*	id:3
+page:controls		*	id:9
+page:settings		*	id:12
+page:mainmenu		*,!3bcfaa50e24e4e1f	rows:SINGLE PLAYER|COOPERATIVE PLAY|MULTIPLAYER|GAME SETTINGS|LANGUAGE
+page:challenges2		*	id:2
+page:skillpoints		*	id:21
+page:cheats		*	id:20
+page:stats		*	id:23
+page:leaderboard		*	id:24
+page:skins		*	id:28
+page:save		*	id:8
+page:load		*	id:7
+page:single		*,!3bcfaa50e24e4e1f	rows:NEW GAME|LOAD
+page:language		*,!3bcfaa50e24e4e1f	rows:ENGLISH|FRENCH|SPANISH
+page:cardcheck		*	id:31
+page:update		*	id:34
+page:options		*,!3bcfaa50e24e4e1f	rows:CONTROL OPTIONS|GAME SETTINGS|SAVE|LOAD|QUIT|BACK
+page:cinematics		*	id:17
+page:conceptart		*	id:25
+page:epilogues		*	id:26
+page:cutaways		*	id:27
+page:results		*	id:200
+page:vendor		*	id:15
+page:al		*	id:16
+page:cards		*	id:29
+page:message		*	id:201
+page:pause		*,!3bcfaa50e24e4e1f	rows:WEAPONS|CHALLENGES|PLANETS|EQUIPMENT|HELP|OPTIONS|EXTRAS|RETURN TO DREADZONE STATION|QUIT TO MAIN MENU|QUIT TO DESKTOP|BACK

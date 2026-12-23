@@ -1,0 +1,85 @@
+<!doctype html>
+<!-- THE SIMPSONS: HIT & RUN (PS2), phone pre-launcher MOCK-UP v1 (2026-12-22). Click it, or arrows / Enter.
+     WHAT IS THE GAME'S OWN HERE: every picture is a frame our PC port drew from HIS disc on 2026-12-22 (D:\ratchet-port\ref-simpsons-b
+     and -c, headless): the boot (20th Century Fox, Gracie Films, Radical, the road-sign logo with "Press START button", the wasp
+     cameras in the clouds), the logo (run c, frame 3500), and the whole MENU SCREEN (run c, frame 5000): the Simpsons' living room
+     seen through a TV screen, Homer asleep, the wasp camera on the rug, the item's name in yellow block letters, bare on the wall, between two green
+     arrows at the top (ours sits on a green street-sign plate after the logo's, which also covers the picture's own NEW GAME), "(X) Accept" at the bottom; left/right changes the item, and the thing in the room that belongs to it lights
+     up yellow (the newspaper for NEW GAME).
+     THE LAYOUT FOLLOWS THE GAME: one item at a time between the arrows, changed with left/right, inside the TV screen.
+     OUR OWN DESIGN (not from the game): the TV's body left and right of the screen (the phone is wider than a TV): the logo, the
+     channel list, the dials, the speaker; the save on a yellow road sign after the logo's; the static burst on a change, the snow on
+     the room's little TV, the scan lines.
+     NOT KNOWN YET: which thing in the room lights up for each item other than NEW GAME, and the game's own list of items (only NEW
+     GAME was seen). STAND-INS: lettering, SOUNDS, save values (TEST), level list.
+     On the phone nothing of the game is in the app. Size: his phone, 2340 x 1080. Stills: ?sel=N, ?p=boot -->
+<html><head><meta charset="utf-8"><title>Simpsons Hit and Run launcher mock-up v1</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#s{position:relative;width:2340px;height:1080px;overflow:hidden;transform-origin:0 0;background:linear-gradient(#2c2478,#1c1654);cursor:pointer;user-select:none;font-family:"Arial Black",Impact,sans-serif}
+#tv{position:absolute;left:450px;top:0;width:1440px;height:1080px}
+#snow{position:absolute;left:1392px;top:482px;width:152px;height:196px;clip-path:polygon(4% 4%,98% 12%,96% 98%,6% 86%);opacity:.55;mix-blend-mode:screen}
+#patch{position:absolute;left:900px;top:126px;width:540px;height:108px;background:#1d8f58;border:6px solid #f4f4ea;border-radius:16px;box-shadow:0 0 0 5px #0e3b2c,6px 8px 0 rgba(0,0,0,.35);box-sizing:border-box;display:none}
+#name{position:absolute;left:450px;width:1440px;top:128px;text-align:center;font-size:74px;line-height:100px;color:#fff200;letter-spacing:1px;-webkit-text-stroke:10px #17140a;paint-order:stroke fill;text-shadow:5px 6px 0 #17140a;display:none}
+.alt #patch,.alt #name{display:block}
+#arL,#arR{position:absolute;top:150px;width:70px;height:64px;animation:ar .7s ease-in-out infinite}
+#arL{left:756px}#arR{left:1520px;animation-name:ar2}
+@keyframes ar{50%{transform:translateX(-10px)}}@keyframes ar2{50%{transform:translateX(10px)}}
+#desc{position:absolute;left:450px;width:1440px;top:846px;text-align:center;font-family:Arial,sans-serif;font-weight:bold;font-size:34px;color:#fff;text-shadow:3px 3px 0 #000,-1px -1px 0 #000}
+#scan{position:absolute;left:450px;top:0;width:1440px;height:1080px;background:repeating-linear-gradient(rgba(0,0,0,.10) 0 2px,transparent 2px 5px);pointer-events:none;mix-blend-mode:multiply}
+#burst{position:absolute;left:450px;top:0;width:1440px;height:1080px;opacity:0;pointer-events:none}
+/* TV body, left and right */
+.side{position:absolute;top:0;height:1080px;width:450px;background:linear-gradient(90deg,#241c66,#32298a 50%,#241c66);box-shadow:inset 0 0 60px rgba(0,0,0,.6)}
+#L{left:0}#R{left:1890px}
+#logo{position:absolute;left:24px;top:30px;width:402px;border-radius:26px;box-shadow:0 0 0 6px #130e3c,0 10px 0 #130e3c}
+#list{position:absolute;left:44px;top:330px;width:362px}
+.ch{height:66px;line-height:66px;font-size:30px;color:#9d95e6;border-bottom:3px solid #1a1450;padding-left:74px;position:relative;white-space:nowrap}
+.ch b{position:absolute;left:8px;top:13px;width:50px;height:40px;line-height:40px;text-align:center;background:#16103f;color:#7c74c8;font-size:24px;border-radius:8px}
+.ch.on{color:#fff200;text-shadow:3px 3px 0 #17140a}.ch.on b{background:#fff200;color:#17140a}
+.dial{position:absolute;left:150px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#5a50b8,#1d1656);box-shadow:0 8px 0 #130e3c,inset 0 0 0 10px #2a2278}
+.dial i{position:absolute;left:68px;top:12px;width:14px;height:62px;background:#fff200;border-radius:7px;transform-origin:7px 63px;transition:transform .35s cubic-bezier(.3,1.6,.5,1)}
+#grille{position:absolute;left:90px;top:760px;width:270px;height:250px;background:repeating-linear-gradient(#130e3c 0 12px,transparent 12px 30px)}
+/* the save on a road sign */
+#sign{position:absolute;left:105px;top:60px;width:240px;height:240px;background:#f4d200;border:10px solid #17140a;border-radius:26px;transform:rotate(45deg);box-shadow:8px 8px 0 rgba(0,0,0,.4);animation:sw 5s ease-in-out infinite}
+@keyframes sw{0%,100%{transform:rotate(44deg)}50%{transform:rotate(46.5deg)}}
+#signt{position:absolute;left:55px;top:98px;width:340px;text-align:center;color:#17140a;font-size:36px;line-height:42px}
+#signt small{display:block;font-size:24px;font-family:Arial,sans-serif;font-weight:bold}
+.note{position:absolute;font-family:Consolas,monospace;font-weight:normal;font-size:18px;color:#fff;background:rgba(0,0,0,.8);border:1px solid #fff200;padding:3px 8px;white-space:nowrap;z-index:9}
+#boot{position:absolute;inset:0;background:#000;z-index:20}
+#boot img{position:absolute;left:450px;top:0;width:1440px;height:1080px;opacity:0;transition:opacity .7s}
+#skip{position:absolute;right:60px;bottom:40px;color:rgba(255,255,255,.4);font-size:24px;z-index:22;font-family:sans-serif}
+</style></head><body>
+<div id="s">
+  <img id="tv"><canvas id="snow" width="76" height="98"></canvas>
+  <div id="patch"></div><div id="name"></div>
+  <svg id="arL" viewBox="0 0 70 64"><path d="M4 32 62 4 62 60Z" fill="#38b48a" stroke="#0e3b2c" stroke-width="5"/></svg><svg id="arR" viewBox="0 0 70 64"><path d="M66 32 8 4 8 60Z" fill="#38b48a" stroke="#0e3b2c" stroke-width="5"/></svg>
+  <div id="desc"></div><div id="scan"></div><canvas id="burst" width="288" height="216"></canvas>
+  <div id="L" class="side"><img id="logo"><div id="list"></div></div>
+  <div id="R" class="side"><div id="sign"></div><div id="signt">LEVEL 1<small>Homer &nbsp;&middot;&nbsp; 12%</small><small>Slot 1</small></div><div class="note" style="left:60px;top:330px">TEST DATA: your real save is read here</div>
+    <div class="dial" style="top:400px"><i id="d1"></i></div><div class="dial" style="top:580px"><i id="d2" style="transform:rotate(130deg)"></i></div><div id="grille"></div></div>
+  <div id="boot"><img data-k="boot1"><img data-k="boot2"><img data-k="boot3"><img data-k="boot4"><img data-k="boot5"><img data-k="boot6"><div id="skip">tap to skip</div></div>
+</div>
+<script>
+const IMG={};
+const img=k=>IMG[k]||('simpsons-frames/frame_'+k+'.jpg');
+const $=q=>document.querySelector(q),$$=q=>[...document.querySelectorAll(q)],S=$('#s'),Q=new URLSearchParams(location.search);
+function fit(){const k=Math.min(innerWidth/2340,innerHeight/1080);S.style.transform='scale('+k+')'}fit();onresize=fit;
+$('#tv').src=img('menu');$('#logo').src=img('logo');$$('#boot img').forEach(i=>i.src=img(i.dataset.k));
+function noise(c,a){const x=c.getContext('2d'),d=x.createImageData(c.width,c.height);for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=a}x.putImageData(d,0,0)}
+setInterval(()=>noise($('#snow'),255),80);
+let AC;function tone(f,d,v,ty){try{AC=AC||new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type=ty||'square';o.frequency.setValueAtTime(f,AC.currentTime);g.gain.setValueAtTime(v||.04,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
+const M=[['CONTINUE','Level 1, where you left off. TEST'],['NEW GAME',''],['LOAD GAME','Pick one of your saves. TEST'],['LEVELS','Start at any level or mission. Your save is not touched. TEST LIST'],['OPTIONS','Picture, fill the screen, sound, controller.'],['CHEATS','Off unless you turn them on. Never saved into your game.']];
+let page='boot',sel=Q.has('sel')?+Q.get('sel'):0;
+function paint(){S.className='alt';$('#name').textContent=M[sel][0];$('#desc').textContent=M[sel][1];
+  $('#list').innerHTML=M.map((m,i)=>'<div class="ch'+(i==sel?' on':'')+'" data-i="'+i+'"><b>'+(i+1)+'</b>'+m[0]+'</div>').join('');$('#d1').style.transform='rotate('+(sel*52-100)+'deg)'}
+function burst(){const b=$('#burst');noise(b,255);b.style.transition='none';b.style.opacity=.75;setTimeout(()=>{b.style.transition='opacity .25s';b.style.opacity=0},70)}
+function move(d){sel=(sel+d+M.length)%M.length;tone(180,.06,.06,'sawtooth');tone(900,.04,.03);burst();paint()}
+onkeydown=e=>{if(page=='boot')return endBoot();const k=e.key;if(k=='ArrowRight'||k=='ArrowDown')move(1);else if(k=='ArrowLeft'||k=='ArrowUp')move(-1);else if(k=='Enter')tone(520,.2,.06)};
+S.onclick=e=>{if(page=='boot')return endBoot();const c=e.target.closest('.ch');if(c){const i=+c.dataset.i;if(i!=sel){sel=i;burst();tone(180,.06,.06,'sawtooth');paint()}}else{const x=(e.clientX-S.getBoundingClientRect().left)/(S.getBoundingClientRect().width/2340);move(x<1170?-1:1)}};
+let bt=[];function endBoot(){bt.forEach(clearTimeout);$('#boot').style.display='none';page='menu';paint()}
+function boot(){const I=$$('#boot img');let t=300;I.forEach(im=>{bt.push(setTimeout(()=>{I.forEach(x=>x.style.opacity=0);im.style.opacity=1},t));t+=1400});bt.push(setTimeout(endBoot,t))}
+const p=Q.get('p');
+if(p=='boot'){$$('#boot img')[+Q.get('n')||0].style.cssText='opacity:1;transition:none'}
+else if(Q.has('sel')){$('#boot').style.display='none';page='menu';paint()}
+else boot();
+</script></body></html>

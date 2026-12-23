@@ -1,0 +1,172 @@
+index	code	char	how	iou
+33	'!'	!	table	0.89
+34	'"'	"	table	0.70
+35	'#'	#	table	0.81
+36	'$'	$	table	0.69
+37	'%'	%	table	0.57
+38	'&'	&	table	0.75
+39	'''	'	table	0.85
+40	'('	(	table	0.66
+41	')'	)	table	0.68
+42	'*'	*	table	0.79
+43	'+'	+	table	0.72
+44	','	,	table	0.74
+45	'-'	-	table	0.92
+46	'.'	.	table	0.82
+47	'/'	/	table	0.63
+48	'0'	0	table	0.80
+49	'1'	1	table	0.54
+50	'2'	2	table	0.68
+51	'3'	3	table	0.75
+52	'4'	4	table	0.58
+53	'5'	5	table	0.84
+54	'6'	6	table	0.57
+55	'7'	7	table	0.78
+56	'8'	8	table	0.82
+57	'9'	9	table	0.56
+58	':'	:	table	0.77
+59	';'	;	table	0.74
+60	'<'	<	table	0.51
+61	'='	=	table	0.70
+62	'>'	>	table	0.56
+63	'?'	?	table	0.71
+64	'@'	@	table	0.69
+65	'A'	A	table	0.79
+66	'B'	B	table	0.94
+67	'C'	C	table	0.82
+68	'D'	D	table	0.92
+69	'E'	E	table	0.95
+70	'F'	F	table	0.92
+71	'G'	G	table	0.81
+72	'H'	H	table	0.93
+73	'I'	I	table	1.00
+74	'J'	J	table	0.80
+75	'K'	K	table	0.85
+76	'L'	L	table	0.92
+77	'M'	M	table	0.81
+78	'N'	N	table	0.78
+79	'O'	O	table	0.86
+80	'P'	P	table	0.87
+81	'Q'	Q	table	0.76
+82	'R'	R	table	0.69
+83	'S'	S	table	0.74
+84	'T'	T	table	0.92
+85	'U'	U	table	0.86
+86	'V'	V	table	0.80
+87	'W'	W	table	0.77
+88	'X'	X	table	0.83
+89	'Y'	Y	table	0.91
+90	'Z'	Z	table	0.94
+91	'['	[	table	0.95
+92	'\'	\	table	0.87
+93	']'	]	table	0.80
+94	'^'	^	table	0.54
+95	'_'	_	table	0.56
+96	'`'	`	table	0.68
+97	'a'	a	table	0.85
+98	'b'	b	table	0.86
+99	'c'	c	table	0.77
+100	'd'	d	table	0.87
+101	'e'	e	table	0.77
+102	'f'	f	table	0.86
+103	'g'	g	table	0.84
+104	'h'	h	table	0.87
+105	'i'	i	table	0.81
+106	'j'	j	table	0.88
+107	'k'	k	table	0.87
+108	'l'	l	table	0.72
+109	'm'	m	table	0.87
+110	'n'	n	table	0.86
+111	'o'	o	table	0.82
+112	'p'	p	table	0.86
+113	'q'	q	table	0.86
+114	'r'	r	table	0.82
+115	's'	s	table	0.77
+116	't'	t	table	0.59
+117	'u'	u	table	0.81
+118	'v'	v	table	0.72
+119	'w'	w	table	0.76
+120	'x'	x	table	0.85
+121	'y'	y	table	0.71
+122	'z'	z	table	0.86
+123	'{'	{	table	0.94
+124	'|'	|	table	0.99
+125	'}'	}	table	0.92
+126	'~'	~	table	0.70
+129	x8002	I+accent	base matched, game's accent	0.95
+130	x8003	-	original kept (cleaned)	0.62
+131	x8004	-	original kept (cleaned)	0.78
+132	x8005	-	original kept (cleaned)	0.64
+133	x8006	-	original kept (cleaned)	0.63
+134	x8007	-	original kept (cleaned)	0.78
+135	x8008	-	original kept (cleaned)	0.75
+136	x8009	-	original kept (cleaned)	0.63
+137	x800A	-	original kept (cleaned)	0.73
+138	x800B	A+accent	base matched, game's accent	0.79
+139	x800C	A+accent	base matched, game's accent	0.79
+140	x800D	A+accent	base matched, game's accent	0.79
+141	x800E	A+accent	base matched, game's accent	0.79
+142	x800F	A+accent	base matched, game's accent	0.79
+143	x8010	A+accent	base matched, game's accent	0.79
+144	x8011	Æ	shape match	0.80
+145	x8012	-	original kept (cleaned)	0.66
+146	x8013	E+accent	base matched, game's accent	0.95
+147	x8014	E+accent	base matched, game's accent	0.95
+148	x8015	Ê	shape match	0.85
+149	x8016	E+accent	base matched, game's accent	0.95
+150	x8017	I+accent	base matched, game's accent	0.99
+151	x8018	I+accent	base matched, game's accent	0.99
+152	x8019	I+accent	base matched, game's accent	0.93
+153	x801A	-	original kept (cleaned)	0.55
+154	x801B	N+accent	base matched, game's accent	0.78
+155	x801C	-	original kept (cleaned)	0.56
+156	x801D	-	original kept (cleaned)	0.56
+157	x801E	-	original kept (cleaned)	0.76
+158	x801F	-	original kept (cleaned)	0.68
+159	x8020	-	original kept (cleaned)	0.65
+160	x8021	-	original kept (cleaned)	0.72
+161	x8022	U+accent	base matched, game's accent	0.86
+162	x8023	U+accent	base matched, game's accent	0.86
+163	x8024	U+accent	base matched, game's accent	0.86
+165	x8026	U+accent	base matched, game's accent	0.86
+166	x8027	ß	shape match	0.79
+167	x8028	-	original kept (cleaned)	0.51
+168	x8029	-	original kept (cleaned)	0.61
+169	x802A	-	original kept (cleaned)	0.71
+170	x802B	-	original kept (cleaned)	0.72
+171	x802C	-	original kept (cleaned)	0.57
+172	x802D	-	original kept (cleaned)	0.56
+173	x802E	æ	shape match	0.79
+174	x802F	-	original kept (cleaned)	0.76
+175	x8030	-	original kept (cleaned)	0.60
+176	x8031	-	original kept (cleaned)	0.64
+177	x8032	-	original kept (cleaned)	0.65
+178	x8033	-	original kept (cleaned)	0.58
+179	x8034	-	original kept (cleaned)	0.52
+180	x8035	-	original kept (cleaned)	0.51
+181	x8036	I+accent	base matched, game's accent	0.93
+182	x8037	-	original kept (cleaned)	0.68
+183	x8038	n+accent	base matched, game's accent	0.86
+184	x8039	-	original kept (cleaned)	0.58
+185	x803A	-	original kept (cleaned)	0.61
+186	x803B	-	original kept (cleaned)	0.76
+187	x803C	-	original kept (cleaned)	0.78
+188	x803D	-	original kept (cleaned)	0.58
+189	x803E	-	original kept (cleaned)	0.76
+190	x803F	-	original kept (cleaned)	0.66
+191	x8040	-	original kept (cleaned)	0.59
+192	x8041	-	original kept (cleaned)	0.69
+193	x8042	-	original kept (cleaned)	0.56
+194	x8043	-	original kept (cleaned)	0.47
+195	x8044	Œ	shape match	0.85
+196	x8045	-	original kept (cleaned)	0.78
+197	x8046	-	original kept (cleaned)	0.63
+198	x8047	-	original kept (cleaned)	0.50
+199	x8048	Y+accent	base matched, game's accent	0.91
+200	x8049	-	original kept (cleaned)	0.78
+201	x804A	-	original kept (cleaned)	0.78
+202	x804B	-	original kept (cleaned)	0.73
+203	x804C	-	original kept (cleaned)	0.70
+204	x804D	-	original kept (cleaned)	0.72
+205	x804E	-	original kept (cleaned)	0.56
+206	x804F	-	original kept (cleaned)	0.71

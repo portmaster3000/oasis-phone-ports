@@ -1,0 +1,9 @@
+Level code images for the phone's FULL SCREEN setting (19.5:9), made from prepare-dl (2026-12-22).
+Two changes per image, both in the game's own camera code (station addresses; measured in pc-dl-probe states wide43/wide169 and phone-fill.state):
+1. 0x546BDC: the widescreen divisor of the camera's VERTICAL slope 1.3333 (0x3FAAAAAA) -> 1.625 (0x3FD00000) = (19.5/9)/(4/3).
+   Alone this is the game's own wide mode taken further: right proportions, but a ZOOM (same width, less height).
+2. Every "default field of view" 0.62 (0x3F1EB852, 8 sites a level: init 0x546AAC, the compare at 0x546D30, six resets) -> 0.755625 = 0.62 * 1.21875,
+   so the vertical view is the 16:9 one again and the extra screen width is extra VIEW. Zooms the game sets itself are not changed.
+CORRECTION 2026-12-22 (run fill9): with change 2 in the two MENU images (003F0D80, 003F1000_boot) the phone served none of the menu code
+("no library serves 0x0045CB88 ..." 60 times from frame 10) and the interpreter ran the game at 1.7 pictures a second. Those two images
+have change 1 only again (as in the build that worked); the 14 level images keep both changes.

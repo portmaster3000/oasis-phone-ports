@@ -1,0 +1,177 @@
+<!doctype html>
+<!-- SHADOW OF THE COLOSSUS (PS2), phone pre-launcher MOCK-UP v1 (2026-12-22). Click it, or arrows / Enter / Backspace / a pad.
+     HIS WORDS: "custom as if dev teelased prellunacher adn boot sewuqqnxce", "full ffancy mode", "custom 3d wallpaper live video loop of
+     stomthing from the game", "save icon head icon profile ... go where it make sense and fallow countlity".
+     WHAT IS THE GAME'S OWN HERE: every picture is a frame our PC port drew from HIS disc on 2026-12-22 (D:\ratchet-port\ref-sotc-wide,
+     headless, twice the PS2 resolution): the Sony line (frame 300), the storm sky and the hawk over the cliffs (700-1700), the white
+     fade the title comes out of (1900), the title backdrop (2000-3000, the sky really moves between them), the Load Game map (2400)
+     and the Options screen (3200). The LOGO is lifted off title frame 2100 (dark letters keyed from the sky), not redrawn.
+     THE LAYOUT FOLLOWS THE GAME: logo top right; a small menu bottom left in white with a soft dark edge, a white triangle on the chosen
+     line and the others dimmed (title frame); Load Game is the parchment map with the "MEMORY CARD / slot" box top left and messages in
+     a dark box with a thin white border (frame 2400); Options is small white type in two columns on black film grain, with segmented
+     bars, a small arrow under the chosen step, and "X = Confirm / triangle = Back" bottom right (frame 3200).
+     OUR OWN DESIGN (not from the game, said on the page): the line of light that runs to the chosen entry (after the sword's light),
+     the drifting dust, the slow breathing of the white haze, the I-XVI row (plain numerals in the logo's colour; no idol art drawn).
+     STAND-INS: the menu lettering (the game's own font is drawn from its files on the phone), the SOUNDS (soft made tones; the game's
+     cursor/confirm sounds and its title music are inside NICO.DAT on his disc, not located yet), and all save numbers (marked TEST).
+     On the phone nothing of the game is in the app: pictures, loop, sounds and music are files read from his own disc data.
+     Size: his phone, 2340 x 1080. Still pictures: add ?p=main|load|options|scenes|boot1|boot2 &sel=N to the address. -->
+<html><head><meta charset="utf-8"><title>Shadow of the Colossus launcher mock-up v1</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}
+#s{position:relative;width:2340px;height:1080px;overflow:hidden;transform-origin:0 0;background:#d9dccb;cursor:pointer;user-select:none;
+   font-family:"Arial Rounded MT Bold","Trebuchet MS",Verdana,sans-serif}
+.full{position:absolute;inset:0}
+#bgA,#bgB{position:absolute;inset:-40px;width:2420px;height:1160px;object-fit:cover;transition:opacity 5s linear;will-change:transform,opacity}
+#bgA{animation:drift 46s ease-in-out infinite alternate}#bgB{animation:drift 46s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:scale(1) translate(0,0)}to{transform:scale(1.07) translate(-26px,-10px)}}
+#haze{background:radial-gradient(1500px 620px at 62% 8%,rgba(255,255,250,.95),rgba(255,255,250,.42) 45%,rgba(255,255,250,0) 75%);animation:breathe 9s ease-in-out infinite;mix-blend-mode:screen}
+@keyframes breathe{0%,100%{opacity:.55}50%{opacity:1}}
+#floor{background:linear-gradient(180deg,rgba(40,44,30,0) 55%,rgba(40,44,30,.38))}
+#logo{position:absolute;right:92px;top:58px;width:1180px;opacity:0;transform:translateY(-14px);transition:opacity 2.4s,transform 2.4s;filter:drop-shadow(0 0 22px rgba(255,255,240,.9))}
+.up #logo{opacity:1;transform:none}
+#menu{position:absolute;left:118px;bottom:150px}
+.m{position:relative;font-size:44px;line-height:70px;padding-left:66px;color:rgba(255,255,255,.5);text-shadow:0 0 6px rgba(40,44,30,.95),0 0 14px rgba(40,44,30,.7),2px 2px 3px rgba(30,33,22,.9);
+   opacity:0;transform:translateX(-22px);transition:opacity .9s,transform .9s,color .25s;white-space:nowrap}
+.up .m{opacity:1;transform:none}
+.m.on{color:#fff}
+.m.on:before{content:"";position:absolute;left:16px;top:22px;border-left:24px solid #fff;border-top:13px solid transparent;border-bottom:13px solid transparent;filter:drop-shadow(0 0 5px rgba(30,33,22,1));animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(7px)}}
+.m small{font-size:27px;margin-left:22px;color:rgba(255,255,255,.72)}
+#beam{position:absolute;left:0;height:3px;width:0;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,255,244,.95) 70%,#fff);box-shadow:0 0 16px 4px rgba(255,255,230,.75);opacity:0;pointer-events:none}
+#beam.go{animation:beam .7s ease-out}
+@keyframes beam{0%{width:0;opacity:1}60%{width:176px;opacity:1}100%{width:176px;opacity:0}}
+#copy{position:absolute;right:96px;bottom:44px;font-size:30px;color:#fff;text-shadow:0 0 6px rgba(40,44,30,.95),2px 2px 3px rgba(30,33,22,.9);opacity:0;transition:opacity 1.4s}
+.up #copy{opacity:.92}
+#help{position:absolute;left:118px;bottom:44px;font-size:27px;color:rgba(255,255,255,.86);text-shadow:0 0 6px rgba(40,44,30,.95),2px 2px 3px rgba(30,33,22,.9);opacity:0;transition:opacity 1.4s}
+.up #help{opacity:1}
+.btn{display:inline-block;width:34px;height:34px;border-radius:50%;background:rgba(40,44,60,.75);border:2px solid rgba(255,255,255,.55);text-align:center;line-height:32px;font-size:22px;margin:0 8px 0 26px;vertical-align:-4px}
+.bx{color:#9db4ff}.bt{color:#8fe0a8}
+/* the save, where the game keeps saves: a piece of its own map, under its own slot box */
+#card{position:absolute;right:96px;bottom:118px;width:640px;opacity:0;transform:translateY(24px);transition:opacity .6s,transform .6s}
+.up.s0 #card{opacity:1;transform:none}
+#card .map{height:300px;border:2px solid rgba(255,255,255,.75);box-shadow:0 10px 40px rgba(30,33,22,.55);background-size:1440px 1080px;background-position:-470px -330px;position:relative;overflow:hidden}
+#card .ring{position:absolute;left:259px;top:92px;width:60px;height:60px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 18px 6px rgba(255,255,230,.8);animation:ring 2.6s ease-out infinite}
+@keyframes ring{0%{transform:scale(.4);opacity:1}100%{transform:scale(1.7);opacity:0}}
+.gbox{background:rgba(52,50,46,.82);border:2px solid rgba(255,255,255,.82);color:#fff;padding:10px 20px;font-size:27px;line-height:38px}
+.gbox i{font-style:normal;color:rgba(255,255,255,.55)}
+#card .gbox{margin-top:-2px}
+#num{position:absolute;right:100px;top:232px;width:1150px;display:flex;justify-content:space-between;font-family:Georgia,"Times New Roman",serif;font-size:30px;letter-spacing:1px;opacity:0;transition:opacity 2.4s 1.2s}
+.up #num{opacity:1}
+#num span{color:rgba(51,36,27,.28)}#num span.d{color:#33241b;text-shadow:0 0 12px rgba(255,255,240,.95)}
+.note{position:absolute;font-family:Consolas,monospace;font-size:19px;color:#fff;background:rgba(150,30,30,.78);padding:3px 10px}
+/* pages */
+.page{position:absolute;inset:0;opacity:0;pointer-events:none;transition:opacity .55s}
+.page.show{opacity:1;pointer-events:auto}
+#pload{background:#b7b2a9}
+#pload .mapimg{position:absolute;left:0;top:0;width:1440px;height:1080px}
+#pload .edge{position:absolute;left:1240px;top:0;width:260px;height:1080px;background:linear-gradient(90deg,rgba(183,178,169,0),#b7b2a9 78%)}
+#pload .col{position:absolute;left:1500px;top:96px;width:760px}
+.slot{font-size:30px;line-height:40px;color:rgba(255,255,255,.5);padding-left:54px;position:relative}
+.slot.on{color:#fff}.slot.on:before{content:"";position:absolute;left:16px;top:9px;border-left:20px solid #fff;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.slot small{font-size:24px;color:rgba(255,255,255,.65);margin-left:16px}
+#popt{background:#0d0d0d}
+canvas.grain{position:absolute;inset:0;width:2340px;height:1080px;opacity:.42}
+.o{position:absolute;color:rgba(255,255,255,.5);font-size:32px;line-height:44px;white-space:nowrap}
+.o b{font-weight:normal;color:#fff}.o .v{padding-left:46px}.o .v span{margin-right:58px}
+.o.on>span:first-child{color:#fff}.o.on>span:first-child:before{content:"\25B6";font-size:20px;position:absolute;left:-30px;top:1px;color:#fff}
+.bar{display:inline-block;height:9px;margin:6px 0 0 46px}.bar u{display:inline-block;width:15px;height:9px;margin-right:4px;background:rgba(255,255,255,.3)}.bar u.f{background:#fff}
+.tile{display:inline-block;width:164px;height:112px;margin:0 14px 14px 0;background:rgba(58,56,52,.82);border:2px solid rgba(255,255,255,.35);color:rgba(255,255,255,.5);font-family:Georgia,serif;font-size:46px;text-align:center;line-height:108px;box-sizing:border-box}
+#det .h{font-size:54px;color:#33241b;font-family:Georgia,serif}#det .hs{font-size:30px;color:rgba(51,36,27,.75);margin:6px 0 34px}
+.kv{font-size:34px;line-height:58px;color:#33241b;border-bottom:1px solid rgba(51,36,27,.3);width:640px}.kv i{font-style:normal;display:inline-block;width:240px;color:rgba(51,36,27,.6)}
+.rn{width:720px;display:flex;justify-content:space-between;font-family:Georgia,serif;font-size:27px;margin-top:40px}.rn span{color:rgba(51,36,27,.3)}.rn span.d{color:#33241b}
+.scn .ring{visibility:hidden}
+.tile small{display:block;font-family:"Arial Rounded MT Bold",Verdana,sans-serif;font-size:19px;line-height:20px;margin-top:-18px;color:rgba(255,255,255,.4)}
+.tile.on{color:#fff;border-color:#fff;box-shadow:0 0 26px rgba(255,255,240,.9)}
+/* boot */
+#boot{position:absolute;inset:0;background:#000;z-index:20;transition:opacity 1.6s}
+#boot img{position:absolute;inset:-30px;width:2400px;height:1140px;object-fit:cover;opacity:0;transition:opacity 1.5s;animation:drift 20s linear infinite alternate}
+#white{position:absolute;inset:0;background:#fffff6;opacity:0;z-index:21;pointer-events:none;transition:opacity 1.3s}
+#skip{position:absolute;right:60px;bottom:40px;color:rgba(255,255,255,.4);font-size:24px;z-index:22}
+canvas#dust{position:absolute;inset:0;pointer-events:none}
+</style></head><body>
+<div id="s">
+  <img id="bgA"><img id="bgB" style="opacity:0">
+  <div id="haze" class="full"></div><div id="floor" class="full"></div>
+  <canvas id="dust" width="2340" height="1080"></canvas>
+  <img id="logo" src="sotc-frames/logo.png">
+  <div id="num"></div>
+  <div id="card"><div class="map"><div class="ring"></div></div>
+    <div class="gbox">MEMORY CARD &nbsp;<i>slot 1</i><br>Shrine of Worship &nbsp;<i>&middot;</i>&nbsp; 02:14:08 &nbsp;<i>&middot;</i>&nbsp; III of XVI</div>
+    <div class="note" style="right:0;top:-32px">TEST DATA: read from your real save on the phone</div></div>
+  <div id="beam"></div>
+  <div id="menu"></div>
+  <div id="help"><span class="btn bx" style="margin-left:0">&#10005;</span>= Confirm<span class="btn bt">&#9651;</span>= Back</div>
+  <div id="copy">&copy; 2005 Sony Computer Entertainment Inc.</div>
+
+  <div class="page" id="pload"><img class="mapimg"><div class="edge"></div>
+    <div class="gbox" style="position:absolute;left:66px;top:83px;width:316px;height:128px;background:#3a3834;font-size:30px;line-height:40px;padding:8px 20px"><span id="boxh"></span><div id="slots"></div></div>
+    <div class="gbox" style="position:absolute;left:226px;top:851px;width:940px;height:100px;background:#3a3834;font-size:34px;line-height:48px;padding:10px 20px" id="loadmsg"></div>
+    <div class="ring" style="position:absolute;left:688px;top:566px;width:60px;height:60px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 18px 6px rgba(255,255,230,.8);animation:ring 2.6s ease-out infinite"></div>
+    <div class="col" id="det"></div>
+    <div id="help2" style="position:absolute;right:96px;bottom:44px;font-size:27px;color:#fff"><span class="btn bx">&#10005;</span>= Confirm<span class="btn bt">&#9651;</span>= Back</div></div>
+
+  <div class="page" id="popt"><canvas class="grain" width="1170" height="540"></canvas><div id="opts"></div>
+    <div style="position:absolute;right:300px;bottom:150px;font-size:27px;color:#fff;line-height:44px"><span class="btn bx">&#10005;</span>= Confirm<br><span class="btn bt">&#9651;</span>= Back</div></div>
+
+  <div id="boot"><img data-k="boot00300"><img data-k="boot00700"><img data-k="boot00900"><img data-k="boot01200"><img data-k="boot01500"><img data-k="boot01700"><div id="skip">tap to skip</div></div>
+  <div id="white"></div>
+</div>
+<script>
+const IMG={};
+const img=k=>IMG[k]||('sotc-frames/frame_'+k+'.jpg');
+const $=q=>document.querySelector(q), S=$('#s'), Q=new URLSearchParams(location.search);
+function fit(){const k=Math.min(innerWidth/2340,innerHeight/1080);S.style.transform='scale('+k+')'}fit();onresize=fit;
+// ---- living backdrop: the title's own frames, cross-faded (on the phone: one seamless video loop recorded from the game)
+const BG=['bg02000','bg02100','bg02800','bg02900','bg03000'];let bi=0,flip=0;
+$('#bgA').src=img(BG[0]);$('#bgB').src=img(BG[1]);
+setInterval(()=>{bi=(bi+1)%BG.length;const a=$('#bgA'),b=$('#bgB');if(flip){a.src=img(BG[bi]);a.style.opacity=1;b.style.opacity=0}else{b.src=img(BG[bi]);b.style.opacity=1;a.style.opacity=0}flip^=1},6000);
+$('#card .map').style.backgroundImage='url('+img('map')+')';$('#pload .mapimg').src=img('map');
+document.querySelectorAll('#boot img').forEach(i=>i.src=img(i.dataset.k));
+// ---- dust in the light (our own design)
+const D=$('#dust').getContext('2d'),P=[...Array(70)].map((_,i)=>({x:(i*331)%2340,y:(i*197)%1080,r:1+(i%4)*.7,v:.12+(i%5)*.05,a:.12+(i%6)*.05,p:i}));
+(function dust(t){D.clearRect(0,0,2340,1080);for(const p of P){p.x+=p.v*1.4;p.y-=p.v*.5+Math.sin((t/1700)+p.p)*.12;if(p.x>2360)p.x=-10;if(p.y<-10)p.y=1090;
+  D.beginPath();D.fillStyle='rgba(255,255,244,'+(p.a*(.6+.4*Math.sin(t/900+p.p)))+')';D.arc(p.x,p.y,p.r,0,7);D.fill()}requestAnimationFrame(dust)})(0);
+// ---- film grain of the game's Options screen
+const G=[...document.querySelectorAll('canvas.grain')].map(c=>c.getContext('2d'));
+setInterval(()=>{for(const g of G){const d=g.createImageData(1170,540);for(let i=0;i<d.data.length;i+=4){const v=Math.random()*Math.random()*120|0;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}g.putImageData(d,0,0)}},90);
+// ---- sounds: STAND-INS (soft made tones) until the game's own are located in NICO.DAT
+let AC;function tone(f,d,v){try{AC=AC||new AudioContext();const o=AC.createOscillator(),g=AC.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(v||.05,AC.currentTime);g.gain.exponentialRampToValueAtTime(.0001,AC.currentTime+d);o.connect(g).connect(AC.destination);o.start();o.stop(AC.currentTime+d)}catch(e){}}
+// ---- menus
+const MAIN=[['Continue','Shrine of Worship'],['New Game'],['Load Game'],['Scene Select'],['Options']];
+$('#menu').innerHTML=MAIN.map((m,i)=>'<div class="m" style="transition-delay:'+(1.1+i*.16)+'s,'+(1.1+i*.16)+'s,0s">'+m[0]+(m[1]?'<small>'+m[1]+'</small>':'')+'</div>').join('');
+const R=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII','XIII','XIV','XV','XVI'];
+$('#num').innerHTML=R.map((r,i)=>'<span class="'+(i<3?'d':'')+'">'+r+'</span>').join('');
+
+const OPT=[[150,170,'Picture',['1x','2x','3x'],1],[150,300,'Fill the Screen',['OFF','ON'],1],[150,430,'Frame Rate',['30','60'],0],[150,560,'Launcher Music',['OFF','ON'],1],
+           [1150,170,'Infinite Grip',['OFF','ON'],0],[1150,300,'Infinite Health',['OFF','ON'],0],[1150,430,'Time of Day',['Game','Dawn','Dusk'],0],[1150,560,'Colossus Idols',['Game','All'],0],[150,760,'Return',[],0]];
+$('#opts').innerHTML='<div class="o" style="left:150px;top:80px;color:rgba(255,255,255,.35);font-size:24px">PHONE</div><div class="o" style="left:1150px;top:80px;color:rgba(255,255,255,.35);font-size:24px">CHEATS &nbsp; off unless you turn them on &middot; never saved into your game</div>'+
+ OPT.map(o=>'<div class="o" style="left:'+o[0]+'px;top:'+o[1]+'px"><span>'+o[2]+'</span>'+(o[3].length?'<div class="v">'+o[3].map((v,j)=>'<span'+(j==o[4]?' style="color:#fff"':'')+'>'+v+'</span>').join('')+'</div>':'')+'</div>').join('')+
+ '<div class="note" style="left:150px;bottom:60px">OUR OWN PAGE in the game\'s Options style. Cheat list is a plan: each one needs its address found in the game first.</div>';
+let page='boot',sel=+Q.get('sel')||0,sub=0;
+function paint(){S.className=(page=='boot'?'':'up ')+'s'+(page=='main'?sel:'x');
+  document.querySelectorAll('.m').forEach((e,i)=>e.classList.toggle('on',i==sel));
+  $('#pload').classList.toggle('show',page=='load'||page=='scn');$('#popt').classList.toggle('show',page=='opt');
+  document.querySelectorAll('#opts .o').forEach((e,i)=>e.classList.toggle('on',i-2==sub));
+  const TH=['first','second','third','fourth','fifth','sixth','seventh','eighth','ninth','tenth','eleventh','twelfth','thirteenth','fourteenth','fifteenth','sixteenth'];
+  $('#boxh').textContent=page=='scn'?'SCENE SELECT':'MEMORY CARD';
+  $('#slots').innerHTML=page=='scn'?'<div class="slot on">colossus '+R[sub]+'</div>':'<div class="slot'+(sub?'':' on')+'">slot 1</div><div class="slot'+(sub?' on':'')+'">slot 2</div>';
+  $('#loadmsg').innerHTML=page=='scn'?'Start at the '+TH[sub]+' colossus?<br><span style="color:rgba(255,255,255,.55)">Your save is not touched.</span>':sub?'No Shadow of the Colossus save data present on<br>memory card (PS2) in MEMORY CARD slot 2.':'Shrine of Worship &nbsp;<span style="color:rgba(255,255,255,.55)">&middot;</span>&nbsp; 02:14:08<br><span style="color:rgba(255,255,255,.55)">Load this save?</span>';
+  $('#det').innerHTML=page=='scn'?'<div class="h">Scene Select</div><div class="hs">Start at any colossus. Your save is not touched.</div><div id="tiles">'+R.map((r,i)=>'<div class="tile'+(i==sub?' on':'')+'">'+r+'</div>').join('')+'</div><div class="note" style="position:static;display:inline-block;margin-top:26px">TO BE READ FROM THE GAME: the sixteen starts and their places on this map</div>'
+   :sub?'':'<div class="h">slot 1</div><div class="hs">Shrine of Worship</div><div class="kv"><i>Time</i>02:14:08</div><div class="kv"><i>Colossi</i>III of XVI</div><div class="rn">'+R.map((r,i)=>'<span class="'+(i<3?'d':'')+'">'+r+'</span>').join('')+'</div><div class="note" style="position:static;display:inline-block;margin-top:30px">TEST DATA: your real saves are read here on the phone</div>';
+  $('#pload').classList.toggle('scn',page=='scn');
+  if(page=='main'){const e=document.querySelectorAll('.m')[sel],b=$('#beam'),r=e.getBoundingClientRect(),s=S.getBoundingClientRect(),k=s.width/2340;
+    b.style.top=((r.top-s.top)/k+34)+'px';b.classList.remove('go');void b.offsetWidth;b.classList.add('go')}}
+function move(d){const n=page=='main'?MAIN.length:page=='load'?2:page=='opt'?OPT.length:16;if(page=='main')sel=(sel+d+n)%n;else sub=(sub+d+n)%n;tone(880,.09,.035);paint()}
+function ok(){if(page=='boot')return endBoot();tone(660,.35,.05);if(page=='main'){sub=0;page=['main','main','load','scn','opt'][sel];paint()}}
+function back(){if(page=='boot')return endBoot();if(page!='main'){tone(330,.25,.04);page='main';paint()}}
+onkeydown=e=>{const k=e.key;if(k=='ArrowDown')move(1);else if(k=='ArrowUp')move(-1);else if(k=='ArrowRight'&&page=='scn')move(1);else if(k=='ArrowLeft'&&page=='scn')move(-1);else if(k=='Enter'||k==' ')ok();else if(k=='Backspace'||k=='Escape')back()};
+S.onclick=e=>{const m=e.target.closest('.m');if(page=='boot')return endBoot();if(m){sel=[...document.querySelectorAll('.m')].indexOf(m);paint();ok()}else if(page!='main')back()};
+// ---- boot: the game's own opening, then the white the title comes out of
+let bt=[];function endBoot(){bt.forEach(clearTimeout);$('#white').style.opacity=1;setTimeout(()=>{$('#boot').style.display='none';page='main';paint();$('#white').style.transition='opacity 2.6s';$('#white').style.opacity=0},page=='boot'?700:0)}
+function boot(){const I=[...document.querySelectorAll('#boot img')];let t=300;I.forEach((im,i)=>{bt.push(setTimeout(()=>{I.forEach(x=>x.style.opacity=0);im.style.opacity=1},t));t+=i?1900:2600});bt.push(setTimeout(endBoot,t))}
+const p=Q.get('p');
+if(p&&p.startsWith('boot')){document.querySelectorAll('#boot img')[p=='boot1'?0:4].style.cssText='opacity:1;transition:none;animation:none'}
+else if(p){$('#boot').style.display='none';document.querySelectorAll('*').forEach(e=>{e.style.transitionDuration='0s';e.style.transitionDelay='0s'});page={main:'main',load:'load',options:'opt',scenes:'scn'}[p]||'main';if(page!='main')sub=+Q.get('sel')||0,sel=0;paint()}
+else boot();
+</script></body></html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- OASiS FFX. No internet, no storage permission: the game image and the memory card live in this app's own folder
+     (Android/data/com.oasis.gta3/files). Vulkan is what the port's renderer (WebGPU) draws through on the phone. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <application android:label="Grand Theft Auto III" android:icon="@mipmap/ic_launcher" android:isGame="true" android:appCategory="game" android:largeHeap="true"
+        android:allowBackup="false" android:extractNativeLibs="true" android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen">
+        <!-- What opens first: the pre-launcher (settings that only change at a start, saves, mods, cheats), then PLAY. -->
+        <activity android:name=".LauncherActivity" android:exported="true" android:screenOrientation="sensorLandscape" android:launchMode="singleTask"
+            android:configChanges="orientation|screenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|smallestScreenSize">
+            <intent-filter><action android:name="android.intent.action.MAIN" /><category android:name="android.intent.category.LAUNCHER" /></intent-filter>
+        </activity>
+        <!-- exported only so a test can start the game over the cable. Its own process: the port ends by ending its process. -->
+        <activity android:name=".GameActivity" android:exported="true" android:screenOrientation="sensorLandscape" android:launchMode="singleTask" android:process=":game"
+            android:configChanges="orientation|screenSize|screenLayout|keyboard|keyboardHidden|navigation|uiMode|density|smallestScreenSize" />
+    </application>
+</manifest>

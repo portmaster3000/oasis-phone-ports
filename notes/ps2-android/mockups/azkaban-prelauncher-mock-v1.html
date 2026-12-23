@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- HARRY POTTER AND THE PRISONER OF AZKABAN (PS2) phone pre-launcher, MOCK-UP v1 (2026-12-22). Designed from the game's OWN title menu as
+     our PC port draws it from his disc: ps2-android\mockups\ref-azkaban-own-menus.png (frames 1950-3600 of games\hp3\shots-h).
+     What is taken from those frames: the Marauder's Map parchment strips with torn edges along the top and bottom, the dark teal map ground,
+     the logo top left, the gold lettering stepping down along a curve with a pale star before each line, the chosen line in white with the
+     green wand light beside it, the trio at the right, the button hint on a torn slip of parchment, and the "I solemnly swear that I am up
+     to no good" ink page as the way in. Nothing of the game is in this file: logo, trio, parchment, lettering, the menu's own move / select
+     sounds and its music are read from his disc on the phone when the launcher runs (where they sit on the disc: NOT LOCATED YET).
+     The shapes here are CSS stand-ins marked as such. Size: his phone, 2340 x 1080. -->
+<html><head><meta charset="utf-8"><title>Azkaban launcher mock-up v1</title>
+<style>
+html,body{margin:0;background:#000}
+#s{position:relative;width:2340px;height:1080px;overflow:hidden;transform-origin:0 0;font-family:"Luminari","Papyrus","Palatino Linotype",serif;
+  background:radial-gradient(ellipse at 78% 40%,#8dbdb4 0,#4f8f88 30%,#1f4a47 62%,#0a1d1c 100%)}
+.parch{position:absolute;left:0;right:0;background:linear-gradient(#e9dcb6,#cdb98a);box-shadow:0 0 30px rgba(0,0,0,.8)}
+#top{top:0;height:120px;clip-path:polygon(0 0,100% 0,100% 84%,96% 90%,90% 84%,83% 92%,74% 86%,66% 93%,55% 86%,47% 92%,38% 85%,29% 93%,20% 86%,11% 92%,4% 86%,0 92%)}
+#bot{bottom:0;height:150px;clip-path:polygon(0 12%,6% 5%,14% 13%,23% 6%,33% 13%,42% 5%,52% 13%,61% 6%,71% 13%,80% 5%,90% 12%,96% 6%,100% 12%,100% 100%,0 100%)}
+.ink{position:absolute;color:#7a4a22;font-size:26px;opacity:.75}
+.art{position:absolute;color:#d8efe9;font-size:26px;border:3px dashed rgba(216,239,233,.5);border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center}
+#logo{left:230px;top:150px;width:640px;height:230px}
+#trio{right:180px;top:170px;width:820px;height:740px}
+.it{position:absolute;color:#d9b85a;font-size:64px;text-shadow:0 3px 6px #000;letter-spacing:1px}
+.it:before{content:"✦";position:absolute;left:-84px;top:8px;font-size:44px;color:#cfc9a8;opacity:.8}
+.it.on{color:#fff}
+.it.on:before{content:"";left:-104px;top:8px;width:64px;height:64px;border-radius:50%;background:radial-gradient(#f4ffe9,#49f25a 45%,rgba(73,242,90,0) 72%);opacity:1}
+#slip{position:absolute;left:1180px;bottom:78px;width:640px;height:104px;background:linear-gradient(#efe4c2,#d6c497);color:#2a2a2a;font:42px "Segoe UI",sans-serif;
+  display:flex;align-items:center;justify-content:center;gap:22px;box-shadow:0 8px 18px rgba(0,0,0,.6);
+  clip-path:polygon(0 8%,5% 0,13% 7%,24% 1%,36% 8%,48% 0,60% 7%,73% 1%,86% 8%,95% 0,100% 8%,100% 92%,94% 100%,84% 93%,72% 100%,60% 93%,47% 100%,35% 93%,22% 100%,10% 93%,4% 100%,0 92%)}
+#slip b{width:58px;height:58px;line-height:58px;border-radius:50%;text-align:center;background:#3a5f86;color:#dfe9f5}
+#info{position:absolute;left:330px;top:846px;color:#e6dcb9;font-size:30px;text-shadow:0 2px 4px #000;font-family:"Palatino Linotype",serif}
+#tag{position:absolute;left:24px;top:36px;color:#6d4a26;font:20px "Segoe UI",sans-serif}
+</style></head><body>
+<div id="s">
+  <div class="parch" id="top"></div><div class="parch" id="bot"></div>
+  <div class="ink" style="left:520px;top:66px">a a</div><div class="ink" style="left:1100px;top:60px">e e</div><div class="ink" style="left:1700px;top:64px">g g</div>
+  <div class="art" id="logo">THE GAME'S OWN LOGO<br>(from his disc)</div>
+  <div class="art" id="trio">HARRY, RON AND HERMIONE<br>the title's own figures (from his disc)</div>
+  <div class="it on" style="left:440px;top:400px">Continue</div>
+  <div class="it" style="left:455px;top:486px">Load Game</div>
+  <div class="it" style="left:480px;top:572px">New Game</div>
+  <div class="it" style="left:510px;top:658px">Options</div>
+  <div class="it" style="left:570px;top:738px">Mischief &nbsp;<span style="font-size:34px;color:#cfc9a8">(mods, cheats, developer menu: off until you say)</span></div>
+  <div id="info">Continue: place, chapter and time are read from your own save · Options: picture, sound, saves</div>
+  <div id="slip"><b>A</b> to select.</div>
+  <div id="tag">MOCK-UP v1 · opens with the ink page "I solemnly swear…" · sounds and music: the game's own, from the disc (not located yet)</div>
+</div>
+<script>function fit(){var k=Math.min(innerWidth/2340,innerHeight/1080);document.getElementById('s').style.transform='scale('+k+')'}fit();onresize=fit</script>
+</body></html>
