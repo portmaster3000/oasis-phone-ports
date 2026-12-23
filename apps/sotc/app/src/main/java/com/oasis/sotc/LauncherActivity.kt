@@ -99,6 +99,8 @@ class LauncherActivity : Activity() {
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        // No game data in the app's folder yet (a fresh install on another phone): the "Get game data" screen first.
+        if (!Settings.disc(this).exists()) { startActivity(Intent(this, DataSetup::class.java)); finish(); return }
         window.attributes = window.attributes.apply { layoutInDisplayCutoutMode = WindowManager.LayoutParams.LAYOUT_IN_DISPLAY_CUTOUT_MODE_ALWAYS }
         pool = android.media.SoundPool.Builder().setMaxStreams(3).build()
         for (n in listOf("move", "ok", "back", "end")) File(Settings.dir(this), "launcher/$n.wav").let { if (it.isFile) sounds[n] = pool!!.load(it.path, 1) }

@@ -10,6 +10,6 @@ No .iso file is needed once the data pack is there (Jak is the exception: it rea
 
 Here now: all twelve apps, each as its newest tested build.
 
-Proven to run from a data pack with no .iso: Hit & Run 14, GTA III 7, Shadow of the Colossus 8, Sly 3 8, Okami 7.
+Proven to run from a data pack with no .iso: Hit & Run 16, GTA III 8, Shadow of the Colossus 9, Sly 3 9, Okami 8. These five open a "Get game data" screen when they have no data yet.
 Still read an .iso until their pack build is proven: God of War 8, Order of the Phoenix 6,
 FFX 57, Kingdom Hearts 17, Deadlocked 32, Azkaban (hp3) 34. Jak 25 reads its .iso like OpenGOAL does.
