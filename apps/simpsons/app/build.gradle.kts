@@ -13,6 +13,7 @@ android {
         versionName = "0.1"
         ndk { abiFilters += "arm64-v8a" }
     }
+    androidResources { noCompress += listOf("oasisdata") }   // a full build's game data is stored as it is
     buildTypes { getByName("debug") { isJniDebuggable = false } }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     packaging { jniLibs { useLegacyPackaging = true; keepDebugSymbols += "**/*.so" } }

@@ -50,6 +50,14 @@ phone (its Wi-Fi was off). Flaw: text under the nav bar on the right. Details in
 the app): a FULL app built locally for his own phones is the next thing to try (Hit & Run first); never on GitHub.
 GitHub releases: `"C:\Program Files\GitHub CLI\gh.exe" release upload builds-<date> apks/<file> --repo dustinpatterson678-crypto/oasis-phone-ports` (check PRIVATE first).
 
+**FULL APPS + DATA FILES ON HIS PRIVATE RELEASE (his word 2026-12-25: "build for on github ... so i dont have to keep transferring iso and apk around"):**
+`build-full.sh <game> <N>` = the plain app + assets/game.oasisdata (the data file MOVED in for the build, moved back after) -> `full\oasis-<g>-full-build<N>.apk`;
+DataSetup unpacks it by itself on a first start. `full-proof.sh <game> <N>` proves it on the phone. Only for one-part data under GitHub's 2 GB a file:
+Hit & Run (full build 17, 1067 MB, PROVEN, on the release, installed on his phone). Bigger games: `datafile.py make <g> datafiles 1900` -> parts under 2 GB,
+attached to the release beside the small APK; on the other phone he picks the parts in "Get game data" (that picker step is NOT proven yet).
+Made + checked: gta3, sotc, sly3, okami (2 parts each). Uploads: about 8.6 MB/s from here (1 GB = 2 min); one game per command (10-minute limit).
+Full apps and data files go ONLY to his private release, PRIVATE checked before each upload; the AI hands them to nobody.
+
 **PRIVATE GITHUB BACKUP (his words 2026-12-25):** staged + committed locally in `D:\oasis-backup\phone-ports` (git, branch main): apps/ (sources of 12 apps),
 tools/, notes/, apks/ (built apps for HIS OWN other phones: 11 + simpsons 14). `tools-py\backup-stage.py` remakes the source copy (allow-list; no discs,
 packs, saves, films, pictures, sound, .so/.a, generated game code, logs, keys). PUSHED 2026-12-25: private repo `dustinpatterson678-crypto/oasis-phone-ports` (branch main; made in the in-app browser after he signed in; anonymous read checked refused before and after), now holding ONLY the two no-disc apps on his word (apps/simpsons, apps/gta3, tools, notes, apks simpsons 14 + gta3 7); other built APKs wait in `D:\oasis-backup\apks-waiting`. Update steps are in CHAT-LOG. (Earlier note, kept:) no tool here can create a repo (no gh, no GitHub connector tools);

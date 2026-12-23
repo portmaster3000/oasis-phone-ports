@@ -27,6 +27,7 @@ import java.util.zip.CRC32
  * The pack is written to files/pack-new and only takes the place of files/pack when EVERY file's CRC matched and the list of contents is
  * there; a broken or stopped copy changes nothing. Saves and the memory card are never touched.
  * Plain look on purpose for this first version (our own screen, not the game's art); it works by touch and by gamepad (focus + A).
+ *   3. a FULL build has the stream inside the app itself and unpacks it on the first start (see onCreate).
  * A test can start it with: am start -n com.oasis.simpsons/.DataSetup --es file <name of a data file in the app's own folder> | --ez wifi true
  */
 class DataSetup : Activity() {
@@ -55,6 +56,10 @@ class DataSetup : Activity() {
         setContentView(box)
         buttons[0].requestFocus()
         intent.getStringExtra("file")?.let { n -> run("Reading " + n) { File(Settings.dir(this), File(n).name).inputStream() } }
+        // A FULL build carries the game's data inside the app (assets/game.oasisdata, put there only by build-full.sh, for his own phones):
+        // with no data in the folder yet it is unpacked by itself, once, with no question. ("asset" = a test asking for it again.)
+        val inApp = try { assets.list("")?.contains("game.oasisdata") == true } catch (e: Exception) { false }
+        if (inApp && (!Settings.disc(this).exists() || intent.getBooleanExtra("asset", false))) run("Preparing the game (first start only)...") { assets.open("game.oasisdata") }
         if (intent.getBooleanExtra("wifi", false)) run("Looking for your PC on the home network...") { wifi() }
     }
 

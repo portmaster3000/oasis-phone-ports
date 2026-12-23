@@ -1,7 +1,7 @@
 # datafile.py   A game's phone data as ONE stream, for the app's own "Get game data" screen (DataSetup.kt), 2026-12-25.
 # His order: "install like a game that was built for android": the app fetches its data itself instead of a hand copy over the cable.
 #
-#   datafile.py make  <game> <out folder>     writes <game>.oasisdata.001, .002 ... (parts of at most 3.9 GB: a FAT32 stick's file limit is 4 GB)
+#   datafile.py make  <game> <out folder> [part MB]   writes <game>.oasisdata.001, .002 ... (parts of at most 3.9 GB: a FAT32 stick's file limit is 4 GB)
 #   datafile.py serve                         offers every game in packs\ to the phone over the home network, until Ctrl+C
 #   datafile.py check <file.001> [...]        reads a made file back and checks every CRC
 #
@@ -173,7 +173,9 @@ def serve():
 
 if __name__ == '__main__':
     a = sys.argv[1:]
-    if a[:1] == ['make'] and len(a) == 3:
+    if a[:1] == ['make'] and len(a) in (3, 4):
+        if len(a) == 4:
+            PART = int(a[3]) * 1024 * 1024   # part size in MB: 1900 for GitHub (2 GB a file at most)
         make(a[1], a[2])
     elif a[:1] == ['serve']:
         serve()
