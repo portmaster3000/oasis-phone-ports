@@ -44,7 +44,7 @@ Jak keeps its .iso (OpenGOAL), his word.
 
 **PRIVATE GITHUB BACKUP (his words 2026-12-25):** staged + committed locally in `D:\oasis-backup\phone-ports` (git, branch main): apps/ (sources of 12 apps),
 tools/, notes/, apks/ (built apps for HIS OWN other phones: 11 + simpsons 14). `tools-py\backup-stage.py` remakes the source copy (allow-list; no discs,
-packs, saves, films, pictures, sound, .so/.a, generated game code, logs, keys). NOT PUSHED: no tool here can create a repo (no gh, no GitHub connector tools);
+packs, saves, films, pictures, sound, .so/.a, generated game code, logs, keys). PUSHED 2026-12-25: private repo `dustinpatterson678-crypto/oasis-phone-ports` (branch main; made in the in-app browser after he signed in; anonymous read checked refused before and after), now holding ONLY the two no-disc apps on his word (apps/simpsons, apps/gta3, tools, notes, apks simpsons 14 + gta3 7); other built APKs wait in `D:\oasis-backup\apks-waiting`. Update steps are in CHAT-LOG. (Earlier note, kept:) no tool here can create a repo (no gh, no GitHub connector tools);
 git's credential manager IS signed in, so once he has made an empty PRIVATE repo: check it is not publicly readable, add it as remote, push.
 Never in it: game data (packs/.iso), saves. Not passed to other people by the AI.
 

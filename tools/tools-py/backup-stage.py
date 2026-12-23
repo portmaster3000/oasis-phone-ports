@@ -13,7 +13,7 @@ SKIPDIR = {'build', '.gradle', '.cxx', '.idea', 'jnilibs', 'sdk', 'gradle-home',
 SKIPNAME = re.compile(r'(apikey|secret|token|password|keystore|local\.properties|\.jks$|\.pem$|\.key$)', re.I)
 SECRET = re.compile(r'(nvapi-[A-Za-z0-9_\-]{20,}|ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)')
 MAX = 2 << 20   # a source file of ours is never 2 MB; bigger text is a dump or a log
-SRC = [('apps/' + g, 'D:/oasis-%s-android' % g) for g in ('simpsons', 'gta3')]   # his word 2026-12-25: only the apps that no longer need a disc file; add a game here when its pack run is proven on the phone
+SRC = [('apps/' + g, 'D:/oasis-%s-android' % g) for g in ('gow', 'sly3', 'sotc', 'okami', 'hp5', 'gta3', 'simpsons', 'ffx', 'kh', 'deadlocked', 'hp3', 'jak')]   # all of them again, his word 2026-12-25 ("pack all apk")
 SRC += [('tools', 'D:/oasis-tools/android'), ('notes/ps2-android', 'ps2-android')]
 if os.path.isdir(OUT):
     for n in os.listdir(OUT):

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jak launcher for the phone: mock-up v2</title>
+<!--
+MOCK-UP v2 (2026-12-23 night). His words on v1: "dont skip on the art desgin for the jak luincher do a new mock up fresehr cleancer smiler style color amaiton life". Same screens and wording as v1 (all from OpenGOAL's launcher); the look is redone: the launcher's own logos and pictures (jak-frames\, fetched from its official source, MOCK-UP ONLY, never in the app), motion and colour. OUR CHOICES, labelled: the floating motes take the four eco colours of Jak 1; the gold of the Play button is the Precursor seal's (icon.webp); the Jak 1 backdrop is a painted stand-in until his own jak1 picture or video is there.
+v1 notes: His words: "andorid style open goal lunacher ... keep all of open goal taba and features working dont missing
+anything ... look how they desgin there luncher and make a semiler one to are for the phone".
+EVERY screen, tab, button and setting below is taken from OpenGOAL's own launcher (its public source, read 2026-12-23):
+  layout: Layout.svelte (header on top, sidebar left, game page with a background behind it)
+  colours: page #141414, header #101010, sidebar #0b0b0b, active marker Tailwind orange-500 (#f97316), Play button #13294b border #1e3a66,
+           other buttons #0b0b0b border #2a2a2a, scrollbar #c2410c (style.css, Sidebar.svelte, Header.svelte, GameControls.svelte)
+  fonts: Noto Sans, Noto Sans Mono for the version labels (fonts.css); here the phone's own sans/mono stand in
+  texts: the launcher's en-US.json (every label is its own wording)
+OURS (labelled "phone" in the mock): what changes because the app has no internet and the PC builds the game data.
+No game art is in this file: the grey panels say what picture goes there (read from his own game data on the phone).
+-->
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;background:#000;color:#fff;font-family:"Noto Sans",system-ui,sans-serif}
+.phone{position:relative;margin:0 auto;width:100vw;max-width:calc(100vh*19.5/9);aspect-ratio:19.5/9;background:#141414;display:flex;flex-direction:column;overflow:hidden}
+.mono{font-family:"Noto Sans Mono",ui-monospace,monospace}
+header{height:7.4%;min-height:26px;background:#101010;display:flex;align-items:center;padding-left:1.2%;gap:.9%;font-size:1.25vw;flex:none}
+header b{font-weight:900;letter-spacing:-.02em;font-size:1.45vw}
+header .sep{height:60%;border-left:1px solid #262626}
+header .k{color:#a3a3a3}header .v{color:#737373}
+header .right{margin-left:auto;display:flex;height:100%}
+header .right div{width:4.4vw;display:flex;align-items:center;justify-content:center;color:#e5e5e5}
+.body{flex:1;display:flex;min-height:0}
+nav{width:6.6%;background:#0b0b0b;border:1px solid rgba(255,255,255,.05);display:flex;flex-direction:column;align-items:center;gap:5%;padding:1.4% 0;flex:none}
+nav button{position:relative;width:74%;aspect-ratio:1;border-radius:14%;border:0;background:#1a1a1a;color:#d4d4d4;font-size:1vw;font-weight:700;line-height:1.05}
+nav button.on{background:#262626;color:#fff}
+nav button.on:before{content:"";position:absolute;left:-18%;top:22%;height:56%;width:5%;background:#f97316;border-radius:0 3px 3px 0}
+nav .low{margin-top:auto;width:100%;border-top:1px solid rgba(255,255,255,.05);padding-top:9%;display:flex;flex-direction:column;align-items:center;gap:8%}
+main{position:relative;flex:1;min-width:0;overflow:hidden}
+.bg{position:absolute;inset:0;background:linear-gradient(135deg,#24303a,#16191d 55%,#101214);display:flex;align-items:flex-start;justify-content:flex-start;padding:2%;color:#6b7280;font-size:1.15vw}
+.page{position:absolute;inset:0;display:none;overflow-y:auto;padding:2.2% 2.6%}
+.page.on{display:block}
+.page.game.on{display:flex}
+.ctl{margin:auto 0 0 auto;display:flex;flex-direction:column;align-items:flex-end;gap:.6vw;width:27vw}
+.ctl h1{margin:0;font-size:2.5vw;text-shadow:0 2px 6px #000;text-align:right}
+.ctl .pt{font-size:1.25vw;color:#e5e5e5;text-shadow:0 2px 6px #000}
+.play{width:100%;height:4.4vw;font-size:2.3vw;font-weight:600;color:#e5e7eb;background:#13294b;border:1px solid #1e3a66;border-radius:.4vw}
+.row3{display:grid;grid-template-columns:1fr 1fr 3.6vw;gap:.6vw;width:100%}
+.btn{height:3.6vw;font-size:1.3vw;font-weight:500;color:#e5e7eb;background:#0b0b0b;border:1px solid #2a2a2a;border-radius:.4vw;padding:0 1vw}
+.btn.blue{background:#13294b;border-color:#1e3a66}.btn.red{border-color:#7f1d1d;color:#fca5a5}
+.menu{position:absolute;right:2.6%;bottom:22%;width:27vw;background:#0f172a;border:1px solid #2a2a2a;border-radius:.5vw;display:none;font-size:1.25vw;z-index:5}
+.menu.on{display:block}.menu div{padding:.75vw 1vw;border-bottom:1px solid #1f2937}.menu small{display:block;color:#a3a3a3;font-size:.95vw}
+h2{font-size:1.9vw;margin:0 0 1vw}h3{font-size:1.4vw;margin:1.4vw 0 .6vw;color:#e5e5e5}
+p,li{font-size:1.2vw;color:#d4d4d4;line-height:1.45}
+.tabs{display:flex;gap:.4vw;border-bottom:1px solid #262626;margin-bottom:1.2vw}
+.tabs button{background:none;border:0;border-bottom:.22vw solid transparent;color:#a3a3a3;font-size:1.35vw;padding:.7vw 1.2vw}
+.tabs button.on{color:#fff;border-color:#f97316}
+.tab{display:none}.tab.on{display:block}
+.set{display:flex;align-items:center;justify-content:space-between;gap:2vw;padding:.8vw 1vw;background:#101010;border:1px solid #232323;border-radius:.4vw;margin-bottom:.5vw;font-size:1.25vw}
+.set small{display:block;color:#a3a3a3;font-size:1vw}
+.tog{width:3.6vw;height:1.9vw;border-radius:1vw;background:#404040;position:relative;flex:none}.tog.on{background:#ea580c}
+.tog:after{content:"";position:absolute;top:.2vw;left:.2vw;width:1.5vw;height:1.5vw;border-radius:50%;background:#fff}.tog.on:after{left:1.9vw}
+.card{background:#101010;border:1px solid #232323;border-radius:.5vw;padding:1vw;font-size:1.2vw}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.8vw}
+.ours{display:inline-block;background:#422006;color:#fdba74;border:1px solid #9a3412;border-radius:.3vw;font-size:.9vw;padding:.05vw .5vw;margin-left:.5vw;vertical-align:middle}
+.steps{display:flex;gap:1vw;margin:1vw 0}.steps div{flex:1;text-align:center;font-size:1.2vw;padding:.8vw;border-radius:.4vw;background:#101010;border:1px solid #232323}
+.steps .done{border-color:#166534;color:#86efac}.steps .now{border-color:#f97316;color:#fdba74}
+pre{background:#0b0b0b;border:1px solid #232323;border-radius:.4vw;padding:1vw;font-size:1vw;color:#a3a3a3;margin:0;white-space:pre-wrap}
+table{width:100%;border-collapse:collapse;font-size:1.15vw}td,th{padding:.6vw .8vw;border-bottom:1px solid #232323;text-align:left}th{color:#a3a3a3;font-weight:500}
+.note{position:fixed;left:0;right:0;bottom:0;background:#111;color:#bbb;font:12px system-ui;padding:6px 10px;border-top:1px solid #333}
+
+/* ---------- v2 look ---------- */
+.phone{background:#0d0f12}
+header{background:linear-gradient(90deg,#0b0b0b,#15110a 55%,#0b0b0b);border-bottom:1px solid rgba(251,191,36,.18)}
+header b{background:linear-gradient(180deg,#fde68a,#f97316);-webkit-background-clip:text;color:transparent}
+.seal{height:70%;animation:spin 14s linear infinite;filter:drop-shadow(0 0 6px rgba(251,191,36,.7))}
+@keyframes spin{to{transform:rotate(360deg)}}
+nav{background:linear-gradient(180deg,#0e0e0e,#090909);border:0;border-right:1px solid rgba(251,191,36,.12);gap:4%}
+nav button{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06);transition:transform .18s cubic-bezier(.2,.9,.3,1.4),background .2s,box-shadow .2s;display:flex;align-items:center;justify-content:center;padding:8%}
+nav button img{max-width:100%;max-height:100%;filter:saturate(.7) brightness(.8);transition:filter .2s}
+nav button.on{background:rgba(249,115,22,.14);box-shadow:0 0 18px rgba(249,115,22,.35),inset 0 0 0 1px rgba(251,191,36,.5);transform:scale(1.08)}
+nav button.on img{filter:none}
+nav button.on:before{background:linear-gradient(#fde68a,#f97316);box-shadow:0 0 10px #f97316}
+.bg{padding:0;transition:opacity .5s;overflow:hidden}
+.bg .pic{position:absolute;inset:-4%;background-size:cover;background-position:center;opacity:0;transition:opacity .7s;animation:drift 38s ease-in-out infinite alternate}
+.bg .pic.on{opacity:1}
+@keyframes drift{from{transform:scale(1.02) translate(-1%,-.6%)}to{transform:scale(1.1) translate(1.4%,.8%)}}
+.bg .jak1{background:radial-gradient(ellipse 60% 45% at 72% 62%,rgba(253,186,116,.95),rgba(249,115,22,.55) 38%,transparent 70%),linear-gradient(180deg,#1b2a4a 0%,#3b3a6b 30%,#b4533a 58%,#f59e0b 70%,#0f3a44 71%,#0a2029 100%)}
+.bg .jak1:after{content:"";position:absolute;left:0;right:0;top:70.5%;height:30%;background:repeating-linear-gradient(180deg,rgba(253,230,138,.22) 0 2px,transparent 2px 9px);mask-image:radial-gradient(ellipse 40% 100% at 72% 0,#000,transparent);animation:sea 5s linear infinite}
+@keyframes sea{to{background-position:0 9px}}
+.bg .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),transparent 35%,transparent 55%,rgba(0,0,0,.72)),linear-gradient(0deg,rgba(0,0,0,.6),transparent 40%)}
+.bg .tag{position:absolute;left:1.5%;bottom:2%;font-size:.95vw;color:rgba(255,255,255,.45)}
+#motes{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.page{animation:in .34s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(1.2vw)}to{opacity:1;transform:none}}
+.page:not(.game){background:rgba(10,12,15,.72);backdrop-filter:blur(14px)}
+.ctl{width:30vw;padding:1.4vw;border-radius:1vw;background:linear-gradient(180deg,rgba(15,17,22,.35),rgba(10,11,14,.78));backdrop-filter:blur(10px);border:1px solid rgba(251,191,36,.18);box-shadow:0 1vw 3vw rgba(0,0,0,.5)}
+.ctl .logo{width:88%;filter:drop-shadow(0 .4vw .8vw rgba(0,0,0,.7));animation:bob 5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-.35vw) rotate(-.6deg)}}
+.ctl h1{font-size:1.35vw;font-weight:600;color:#fde68a;letter-spacing:.04em}
+.ctl .pt{font-size:1.05vw;background:rgba(0,0,0,.45);padding:.2vw .8vw;border-radius:2vw;border:1px solid rgba(255,255,255,.1)}
+.play{position:relative;overflow:hidden;height:4.8vw;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#2a1403;border:0;border-radius:.7vw;background:linear-gradient(180deg,#fde68a,#fbbf24 45%,#f97316);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 .5vw 1.6vw rgba(249,115,22,.5);animation:pulse 2.6s ease-in-out infinite;transition:transform .12s}
+.play:active{transform:scale(.97)}
+.play:after{content:"";position:absolute;top:0;bottom:0;width:30%;left:-40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.65),transparent);animation:shine 3.2s ease-in-out infinite}
+@keyframes shine{0%,55%{left:-40%}100%{left:120%}}
+@keyframes pulse{50%{box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 .5vw 2.6vw rgba(251,191,36,.8)}}
+.btn{background:rgba(12,13,16,.8);border:1px solid rgba(255,255,255,.12);border-radius:.6vw;transition:border-color .15s,background .15s,transform .12s}
+.btn:active{transform:scale(.96);border-color:#f97316}
+.btn.blue{background:linear-gradient(180deg,#1d3a6b,#13294b);border-color:#2a4a7c}
+.menu{display:block;opacity:0;pointer-events:none;transform:translateY(.8vw) scale(.98);transition:opacity .18s,transform .22s cubic-bezier(.2,.9,.3,1.3);background:rgba(13,16,24,.94);backdrop-filter:blur(12px);border:1px solid rgba(251,191,36,.25);border-radius:.8vw;overflow:hidden;bottom:25%;width:30vw}
+.menu.on{opacity:1;pointer-events:auto;transform:none}
+.menu div{border-bottom:1px solid rgba(255,255,255,.06)}.menu div:active{background:rgba(249,115,22,.18)}
+h2{background:linear-gradient(90deg,#fde68a,#f97316);-webkit-background-clip:text;color:transparent;display:inline-block}
+.tabs button{transition:color .2s,border-color .2s}.tabs button.on{border-color:#fbbf24;text-shadow:0 0 12px rgba(251,191,36,.6)}
+.tab.on{animation:in .28s ease}
+.set,.card,.steps div,pre{background:rgba(16,17,20,.75);border-color:rgba(255,255,255,.08);border-radius:.6vw}
+.tog{transition:background .2s}.tog:after{transition:left .2s cubic-bezier(.2,.9,.3,1.4)}.tog.on{background:linear-gradient(90deg,#f97316,#fbbf24)}
+.steps .now{animation:glow 1.4s ease-in-out infinite}@keyframes glow{50%{box-shadow:0 0 14px rgba(249,115,22,.6)}}
+.ours{background:rgba(66,32,6,.7)}
+</style></head><body>
+<div class="phone">
+ <header>
+  <img class="seal" src="jak-frames/icon.webp" alt=""><b>OpenGOAL</b><span class="sep"></span>
+  <span class="mono"><span class="k">Launcher</span> <span class="v">phone 1</span></span><span class="sep"></span>
+  <span class="mono"><span class="k">Tooling</span> <span class="v">v0.3.9</span></span>
+  <div class="right"><div>12:00</div></div>
+ </header>
+ <div class="body">
+  <nav>
+   <button class="on" data-go="jak1"><img src="jak-frames/jak-tpl.webp" alt="Jak 1"></button>
+   <button data-go="jak2"><img src="jak-frames/jak-2.webp" alt="Jak II"></button>
+   <button data-go="jak3"><img src="jak-frames/jak-3.webp" alt="Jak 3"></button>
+   <button data-go="mods"><img src="jak-frames/mods.webp" alt="Mods"></button>
+   <div class="low"><button data-go="settings">&#9881;</button><button data-go="help">?</button></div>
+  </nav>
+  <main>
+   <div class="bg" id="bg">
+     <div class="pic jak1 on" data-for="jak1"></div>
+     <div class="pic" data-for="jak2" style="background-image:url(jak-frames/background-jak2.webp)"></div>
+     <div class="pic" data-for="jak3" style="background-image:url(jak-frames/background-jak3.webp)"></div>
+     <div class="shade"></div><canvas id="motes"></canvas>
+     <div class="tag" id="bgtag">Jak 1 backdrop: painted stand-in until your jak1 picture or jak1.mp4 is in the Backgrounds folder</div>
+    </div>
+
+   <!-- GAME PAGE (Game.svelte + GameControls.svelte) -->
+   <section class="page game on" id="p-jak1">
+    <div class="ctl">
+     <img class="logo" src="jak-frames/jak-tpl.webp" alt=""><h1>Jak &amp; Daxter: The Precursor Legacy</h1>
+     <div class="pt">Played For 0 hours</div>
+     <button class="play">Play</button>
+     <div class="row3"><button class="btn" data-menu="m-feat">Features &#9662;</button><button class="btn" data-menu="m-adv">Advanced &#9662;</button><button class="btn" data-menu="m-cog">&#9881;</button></div>
+    </div>
+    <div class="menu" id="m-feat"><div data-go="textures">Texture Packs</div><div data-go="mods">Mods</div><div data-go="scenes">Scene Select<small>Start at any of the game's own continue points, no save loaded</small></div><div data-go="cheats">Cheats<small>The game's own cheats, all off unless you switch one on</small></div></div>
+    <div class="menu" id="m-adv">
+     <div>Play in Debug Mode</div>
+     <div>Open REPL <span class="ours">phone: over the cable, from the PC</span></div>
+     <div data-go="job">Decompile<small>Extracts game assets (ie. to apply texture replacements)</small><span class="ours">phone: runs on the PC, result is sent over</span></div>
+     <div data-go="job">Compile<small>Rebuild the game. (ie. after modifying OpenGOAL source code)</small><span class="ours">phone: runs on the PC, result is sent over</span></div>
+     <div>Open Game Data Folder</div><div>Open Extracted Assets Folder</div>
+    </div>
+    <div class="menu" id="m-cog">
+     <div>Open Saves Folder</div><div>Open Settings Folder</div><div>Reset Settings</div>
+     <div>Copy Game Executable Command <span class="ours">phone: not needed, shown greyed</span></div>
+     <div style="color:#fca5a5">Uninstall<small>This will not delete any saves or settings</small></div>
+    </div>
+   </section>
+
+   <!-- NOT INSTALLED (Jak II / Jak 3 until he dumps them): setup flow of Job.svelte / GameSetup.svelte -->
+   <section class="page game" id="p-jak2"><div class="ctl"><img class="logo" src="jak-frames/jak-2.webp" alt=""><h1>Jak II</h1><div class="pt">Not installed</div>
+     <button class="play" data-go="job">Install</button><p style="text-align:right">Install via ISO <span class="ours">phone: your own disc dump is read on the PC, the built game is sent over the cable</span></p></div></section>
+   <section class="page game" id="p-jak3"><div class="ctl"><img class="logo" src="jak-frames/jak-3.webp" alt=""><h1>Jak 3</h1><div class="pt">Not installed</div>
+     <button class="play" data-go="job">Install</button><p style="text-align:right">Jak 3 is in Beta! You will encounter minor bugs and instability.</p></div></section>
+
+   <!-- INSTALL / UPDATE JOB (Job.svelte, Progress.svelte, LogViewer.svelte, Requirements.svelte) -->
+   <section class="page" id="p-job">
+    <h2>Install</h2>
+    <div class="card"><b>Requirements</b>
+     <p>&#10003; Phone processor is ARM64 with NEON <span class="ours">phone: stands in for "Your CPU supports AVX"</span><br>
+     &#10003; Graphics supports OpenGL ES 3.2 <span class="ours">phone: stands in for "OpenGL 4.3"</span><br>
+     &#10003; Drive has atleast 4GB of free space</p>
+     <button class="btn">Recheck Requirements</button> <button class="btn">Bypass Requirements</button></div>
+    <div class="steps"><div class="done">Extract</div><div class="done">Decompile</div><div class="now">Compile</div><div>Copy Files <span class="ours">to phone</span></div><div>Done</div></div>
+    <h3>Logs <small style="color:#a3a3a3">Last 250 Lines</small></h3>
+    <pre>[goalc] compiling for arm64 ... 1039 objects</pre>
+    <p><button class="btn blue">Continue</button> <button class="btn">Get Support Package</button></p>
+   </section>
+
+   <!-- TEXTURE PACKS (TexturePacks.svelte) -->
+   <section class="page" id="p-textures">
+    <p><button class="btn" data-go="jak1">&#8592; Back to game page</button></p>
+    <h2>Texture Packs</h2>
+    <p>You can enable as many packs as you want, but if multiple packs replace the same texture, the one higher in the list wins.</p>
+    <p><button class="btn blue">Add New Pack</button> <span class="ours">phone: picks a .zip from the phone's storage</span> <button class="btn">Apply Texture Changes</button></p>
+    <h3>Currently Added Packs</h3>
+    <div class="grid"><div class="card"><b>Example pack</b><br>Textures replaced: 0<br><br><span class="tog"></span> Disabled</div></div>
+    <p style="color:#fdba74">Very large texture packs (hundreds of megabytes) may fail to install or impact game performance.</p>
+   </section>
+
+   <!-- OURS, not OpenGOAL's launcher: SCENE SELECT and CHEATS for Jak 1 (his word 2026-12-22: "make are own cheat and stuff ... and scene
+        slecttor like we did other games we ported"). Both lists are the game's own: the 76 continue points of engine/level/level-info.gc
+        (shown by level code name, "title-start" left out: that is the normal start) and the 18 pc-cheats bits of pc/pc-cheats.gc in bit order.
+        Names in capitals are the game's own menu text (game_custom_text_en-US.json 1090-1097); the others are the code's names.
+        The choice goes to the game through GameActivity's oasis-start.txt. -->
+   <section class="page" id="p-scenes">
+    <p><button class="btn" data-go="jak1">&#8592; Back to game page</button></p>
+    <h2>Scene Select</h2>
+    <p>Starts a fresh game at that spot. Your saves are not loaded and not changed; the game only saves if you pick a slot yourself.</p>
+    <div id="scenelist"></div>
+   </section>
+   <section class="page" id="p-cheats">
+    <p><button class="btn" data-go="jak1">&#8592; Back to game page</button></p>
+    <h2>Cheats</h2>
+    <p>All off by default. What is on here is on for every start (Play, and Scene Select) until you switch it off here.</p>
+    <div class="grid" id="cheatlist"></div>
+   </section>
+
+   <!-- MODS (Mods.svelte, Card.svelte, GameControlsMod.svelte) -->
+   <section class="page" id="p-mods">
+    <h2>Mods</h2>
+    <p><input style="width:40%;height:3vw;background:#0b0b0b;border:1px solid #2a2a2a;border-radius:.4vw;color:#fff;padding:0 1vw;font-size:1.2vw" placeholder="Filter Mods.."> <button class="btn">All Games &#9662;</button> <button class="btn blue">Add from File</button></p>
+    <h3>Installed Mods</h3><p>No mods installed!</p>
+    <h3>Available Mods</h3>
+    <p>You have no mod sources configured or they are unavailable! <span class="ours">phone: no internet in the app; mods come in by "Add from File" or over the cable from the PC's list</span></p>
+    <p><button class="btn" data-go="settings">Go to Mod Settings</button></p>
+    <h3>External Mods</h3><p>Opens a third-party website requiring manual download and installation <span class="ours">phone: opens in your browser app, not in ours</span></p>
+   </section>
+
+   <!-- SETTINGS (Settings.svelte: General, Versions, Mods, Decompiler, Backgrounds) -->
+   <section class="page" id="p-settings">
+    <h2>Settings</h2>
+    <div class="tabs"><button class="on" data-tab="t-gen">General</button><button data-tab="t-ver">Versions</button><button data-tab="t-mods">Mods</button><button data-tab="t-dec">Decompiler</button><button data-tab="t-bg">Backgrounds</button><button data-tab="t-phone">Phone <span class="ours">ours</span></button></div>
+    <div class="tab on" id="t-gen">
+     <div class="set"><div>Change Locale</div><button class="btn">English &#9662;</button></div>
+     <div class="set"><div>Download Locale Specific Font<span class="ours">phone: from the PC over the cable</span></div><button class="btn">Get</button></div>
+     <div class="set"><div>Installation Directory<small>Changing this will require you to reinstall the games and tooling</small></div><span class="mono" style="font-size:1vw;color:#a3a3a3">app folder on the phone</span></div>
+     <div class="set"><div>Automatically keep games updated</div><span class="tog on"></span></div>
+     <div class="set"><div>Automatically uninstall old versions</div><span class="tog on"></span></div>
+     <div class="set"><div>Bypass Requirements Check</div><span class="tog"></span></div>
+     <div class="set"><div>Hide Beta Alerts</div><span class="tog"></span></div>
+     <div class="set"><div>Hide Game Titles</div><span class="tog"></span></div>
+     <div class="set"><div>Hide Playtime</div><span class="tog"></span></div>
+     <div class="set"><div>Reset Launcher Settings</div><button class="btn red">Reset</button></div>
+    </div>
+    <div class="tab" id="t-ver">
+     <p>Configure your active tooling version <span class="ours">phone: the versions listed are the ones built on the PC and sent over; no download in the app</span></p>
+     <table><tr><th></th><th>Version</th><th>Date</th><th>Changes</th><th></th></tr>
+      <tr><td>&#9679;</td><td>v0.3.9 (Active)</td><td>built on your PC</td><td>release notes</td><td><button class="btn">Set as Active Version</button></td></tr></table>
+     <div class="set" style="margin-top:1vw"><div>Always Use Newest</div><span class="tog on"></span></div>
+    </div>
+    <div class="tab" id="t-mods">
+     <p style="color:#fdba74">Mods are provided by third-parties and are not vetted, endorsed or supported by the OpenGOAL team.</p>
+     <div class="set"><div>Mod Source URL<span class="ours">phone: kept as a list; fetched by the PC, not by the app</span></div><button class="btn">Add</button></div>
+     <div class="set"><div>Check for the latest mod version</div><span class="tog on"></span></div>
+    </div>
+    <div class="tab" id="t-dec">
+     <p>Toggle one or more of these options, then run Advanced &gt; Decompile on the game of your choice.</p>
+     <div class="set"><div>Rip Levels (.glb files)</div><span class="tog"></span></div>
+     <div class="set"><div>Rip Collision (.obj files)</div><span class="tog"></span></div>
+     <div class="set"><div>Rip Textures (.png files)</div><span class="tog"></span></div>
+     <div class="set"><div>Rip Streamed Audio (.wav files)</div><span class="tog"></span></div>
+     <div class="set"><div>Rip Music (.wav files)</div><span class="tog"></span></div>
+    </div>
+    <div class="tab" id="t-bg">
+     <p>You can use videos for your launcher backgrounds. Save videos in the backgrounds folder. Name the files jak1.mp4, jak2.mp4, or jak3.mp4</p>
+     <p><button class="btn">Open Backgrounds folder</button> <button class="btn">Download Default Background Videos</button> <span class="ours">phone: copied from the PC over the cable</span></p>
+    </div>
+    <div class="tab" id="t-phone">
+     <p>What our other ports' launchers have, kept in one extra tab so nothing of OpenGOAL's moves:</p>
+     <div class="set"><div>Picture shape</div><button class="btn">FULL SCREEN &#9662;</button></div>
+     <div class="set"><div>Video size</div><button class="btn">720p &#9662;</button></div>
+     <div class="set"><div>Frame smoothing</div><span class="tog on"></span></div>
+     <div class="set"><div>Sound</div><span class="tog on"></span></div>
+     <div class="set"><div>Heat guard<small>slows the picture rate before the phone does it itself</small></div><span class="tog on"></span></div>
+     <div class="set"><div>Controller<small>your pad's buttons, shown as the game names them</small></div><button class="btn">Show</button></div>
+    </div>
+   </section>
+
+   <!-- HELP (Help.svelte) -->
+   <section class="page" id="p-help">
+    <h2>Support &amp; FAQ</h2>
+    <p>If you are reporting an issue or asking for help, download the following support package. <span class="ours">phone: saved as a .zip in the phone's Downloads; nothing is sent anywhere</span></p>
+    <p><button class="btn blue">Download Support Package</button> <button class="btn">Open Log Folder</button> <button class="btn">Default Keybinds</button></p>
+    <p><button class="btn">Report Game Issue</button> <button class="btn">Report Launcher Issue</button> <span class="ours">phone: this is our private build, so these only show a note saying so</span></p>
+   </section>
+  </main>
+ </div>
+</div>
+<div class="note">Mock-up v2. Tap the left bar, Features, Advanced, the cog, and the Settings tabs. Orange tags = where the phone version differs from OpenGOAL's launcher.</div>
+<script>
+const $=s=>document.querySelectorAll(s);
+function go(id){$('.page').forEach(p=>p.classList.toggle('on',p.id==='p-'+id));$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.go===id));$('.menu').forEach(m=>m.classList.remove('on'));
+ const g=['jak1','jak2','jak3'].includes(id);if(g){$('.bg .pic').forEach(p=>p.classList.toggle('on',p.dataset.for===id));document.getElementById('bgtag').style.display=id==='jak1'?'':'none'}}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-go],[data-menu],[data-tab]');if(!t){$('.menu').forEach(m=>m.classList.remove('on'));return}
+ if(t.dataset.menu){const m=document.getElementById(t.dataset.menu),was=m.classList.contains('on');$('.menu').forEach(x=>x.classList.remove('on'));if(!was)m.classList.add('on')}
+ else if(t.dataset.tab){$('.tabs button').forEach(b=>b.classList.toggle('on',b===t));$('.tab').forEach(x=>x.classList.toggle('on',x.id===t.dataset.tab))}
+ else go(t.dataset.go)});
+
+// floating motes in the four eco colours (our choice): blue, yellow, red, green
+(()=>{const c=document.getElementById('motes'),x=c.getContext('2d');let W,H;const col=['96,165,250','250,204,21','248,113,113','74,222,128'];
+const P=Array.from({length:46},(_,i)=>({x:Math.random(),y:Math.random(),r:.6+Math.random()*2.2,s:.00025+Math.random()*.0007,w:Math.random()*6.28,c:col[i%4]}));
+function size(){W=c.width=c.clientWidth;H=c.height=c.clientHeight}size();addEventListener('resize',size);
+(function f(t){x.clearRect(0,0,W,H);for(const p of P){p.y-=p.s;p.w+=.012;if(p.y<-.05){p.y=1.05;p.x=Math.random()}
+ const px=(p.x+Math.sin(p.w)*.012)*W,py=p.y*H,r=p.r*W/900,g=x.createRadialGradient(px,py,0,px,py,r*5);
+ g.addColorStop(0,'rgba('+p.c+',.95)');g.addColorStop(.25,'rgba('+p.c+',.35)');g.addColorStop(1,'rgba('+p.c+',0)');x.fillStyle=g;x.beginPath();x.arc(px,py,r*5,0,6.28);x.fill()}
+ requestAnimationFrame(f)})()})();
+</script>
+<script>
+/* IN THE APP (LauncherActivity's bridge "Android"): pictures and music are files in the app's own folder (files/launcher), never inside the
+   app package; they are handed over as data. Play starts the game screen. In a desktop browser (the mock-up) none of this runs. */
+if (window.Android) {
+  /* the mock-up's own note bar and orange "phone:" remarks are notes for him on the PC, not part of the app */
+  var st = document.createElement('style'); st.textContent = '.note{display:none!important}'; document.head.appendChild(st);
+  document.querySelectorAll('img[src^="jak-frames/"]').forEach(function (i) { var d = Android.frame(i.getAttribute('src').slice(11)); if (d) i.src = d; });
+  document.querySelectorAll('[style*="jak-frames/"]').forEach(function (e) { var m = e.getAttribute('style').match(/jak-frames\/([\w.-]+)/); var d = m && Android.frame(m[1]); if (d) e.style.backgroundImage = 'url(' + d + ')'; });
+  var CH = ['INFINITE GREEN ECO','INFINITE RED ECO','INFINITE BLUE ECO','INFINITE YELLOW ECO','INVINCIBILITY','ALTERNATE DAXTER','ALL MUSIC TRACKS','REAL TIME OF DAY','mirror','big-head','small-head','big-fist','no-tex','hard-rats','hero-mode','huge-head','big-head-npc','oh-my-goodness'];
+  var SC = 'training:training-start training:training-warp training:game-start village1:village1-hut village1:village1-intro village1:village1-warp village1:village1-demo-convo village1:intro-start beach:beach-start jungle:jungle-start jungleb:jungle-tower misty:misty-start misty:misty-silo misty:misty-bike misty:misty-backside misty:misty-silo2 firecanyon:firecanyon-start firecanyon:firecanyon-end village2:village2-start village2:village2-warp village2:village2-dock sunken:sunken-start sunken:sunken1 sunken:sunken2 sunken:sunken-tube1 sunkenb:sunkenb-start sunkenb:sunkenb-helix swamp:swamp-start swamp:swamp-dock1 swamp:swamp-cave1 swamp:swamp-dock2 swamp:swamp-cave2 swamp:swamp-game swamp:swamp-cave3 rolling:rolling-start ogre:ogre-start ogre:ogre-race ogre:ogre-end village3:village3-start village3:village3-warp village3:village3-farside snow:snow-start snow:snow-fort snow:snow-flut-flut snow:snow-pass-to-fort snow:snow-by-ice-lake snow:snow-by-ice-lake-alt snow:snow-outside-fort snow:snow-outside-cave snow:snow-across-from-flut maincave:maincave-start maincave:maincave-to-darkcave maincave:maincave-to-robocave darkcave:darkcave-start robocave:robocave-start robocave:robocave-bottom lavatube:lavatube-start lavatube:lavatube-middle lavatube:lavatube-after-ribbon lavatube:lavatube-end citadel:citadel-start citadel:citadel-entrance citadel:citadel-warp citadel:citadel-launch-start citadel:citadel-launch-end citadel:citadel-plat-start citadel:citadel-plat-end citadel:citadel-generator-start citadel:citadel-generator-end citadel:citadel-elevator finalboss:finalboss-start finalboss:finalboss-fight demo:demo-start halfpipe:halfpipe test-zone:test-zone-start'.split(' ');
+  /* cheats: the switched-on set is remembered by the app (Android.pref); "used" says he has ever touched this page: only then are the
+     other bits sent as OFF, so cheats he unlocked inside the game are left alone until he uses this page. */
+  var on = parseInt(Android.pref('cheats', '0')) || 0, used = Android.pref('cheats_used', '') === '1';
+  function start(scene) { Android.start('jak1', scene || '', String(on), used ? String(~on & 0x3FFFF) : '0'); }
+  var cl = document.getElementById('cheatlist');
+  CH.forEach(function (n, i) { var d = document.createElement('div'); d.className = 'card'; d.innerHTML = '<b>' + n + '</b><br><br><span class="tog' + ((on >> i & 1) ? ' on' : '') + '"></span>';
+    d.addEventListener('click', function () { on ^= 1 << i; used = true; Android.setPref('cheats', String(on)); Android.setPref('cheats_used', '1'); d.querySelector('.tog').classList.toggle('on'); }); cl.appendChild(d); });
+  var sl = document.getElementById('scenelist'), lev = '', row;
+  SC.forEach(function (e) { var k = e.split(':'); if (k[0] !== lev) { lev = k[0]; var h = document.createElement('h3'); h.textContent = lev; sl.appendChild(h); row = document.createElement('p'); sl.appendChild(row); }
+    var b = document.createElement('button'); b.className = 'btn'; b.style.margin = '0 .6vw .6vw 0'; b.textContent = k[1]; b.addEventListener('click', function () { start(k[1]); }); row.appendChild(b); });
+  var pj = document.querySelector('#p-jak1 .play'); if (pj) pj.addEventListener('click', function () { start(''); });
+  /* Jak II / Jak 3: the page says "Not installed / Install" until that game's built data is in the app's folder (his disc, built on the
+     PC, sent over the cable); then the same page plays it. One launcher for all three, as OpenGOAL's own. */
+  ['jak2', 'jak3'].forEach(function (g) { if (!Android.installed(g)) return; var pg = document.getElementById('p-' + g), b = pg.querySelector('.play');
+    pg.querySelector('.pt').textContent = 'Installed'; b.textContent = 'Play'; b.removeAttribute('data-go'); b.addEventListener('click', function () { Android.start(g, '', '0', '0'); });
+    var n = pg.querySelector('p'); if (n && g === 'jak2') n.style.display = 'none'; });
+}
+</script>
+</body></html>

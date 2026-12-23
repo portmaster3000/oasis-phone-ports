@@ -8,4 +8,8 @@ An app alone has no game in it. It needs that game's data from your own disc in 
 (`Android/data/com.oasis.<name>/files/pack`), copied once from the PC by cable or from another phone.
 No .iso file is needed once the data pack is there (Jak is the exception: it reads its .iso like OpenGOAL does).
 
-Here now: Hit & Run and GTA III (the two proven to run without a disc file). The others join as each is proven.
+Here now: all twelve apps, each as its newest tested build.
+
+Proven to run from a data pack with no .iso: Hit & Run 14, GTA III 7, Shadow of the Colossus 8.
+Still read an .iso until their pack build is proven: God of War 8, Sly 3 7, Okami 6, Order of the Phoenix 6,
+FFX 57, Kingdom Hearts 17, Deadlocked 32, Azkaban (hp3) 34. Jak 25 reads its .iso like OpenGOAL does.

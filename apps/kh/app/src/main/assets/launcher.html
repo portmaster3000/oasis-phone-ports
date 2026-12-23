@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- KINGDOM HEARTS (PS2), phone pre-launcher MOCK-UP v2 (2026-12-22). Works: click it or use arrows / Enter / Backspace / a pad.
+     HIS WORDS: "build the launcher as if the devs released it itself", "pre boot animations before the launcher", "ui effect sound everything".
+     WHAT IS THE GAME'S OWN HERE: every picture is a frame our PC port drew from HIS disc (kh1-frames\v2\frame_*.jpg, from a headless run
+     of 1,900 frames, 2026-12-22): "Published by Square Electronic Arts L.L.C." (frame 200), Disney Interactive (500), SQUARESOFT (800),
+     the legal page (1100), the title coming into focus (1400) and the title itself (1800).
+     The layout follows the game: its title menu is thin, wide-spaced capitals on a grey bar with a small square that turns orange on the
+     chosen line (frame 1800, bottom left); its sub-menus are a dark band between two thin periwinkle lines over the dimmed title, with
+     pill buttons, the chosen one red with a small orange light (frames 2000 and 4000 of games\kh\shots-h).
+     WHAT IS A STAND-IN (said on the page too): the lettering fonts and the SOUNDS (three made tones). The game's own cursor, confirm and
+     cancel sounds and its title music are on his disc; where they sit is NOT LOCATED YET.
+     On the phone nothing of the game is in the app: all of it is read from his disc image there. Size: his phone, 2340 x 1080. -->
+<html><head><meta charset="utf-8"><title>Kingdom Hearts</title>
+<style>
+html,body{margin:0;background:#000;overflow:hidden}*{-webkit-tap-highlight-color:transparent;-webkit-touch-callout:none;outline:none}
+#s{position:relative;width:2340px;height:1080px;overflow:hidden;transform-origin:0 0;background:#f4f4f4;font-family:"Trebuchet MS","Segoe UI",sans-serif;-webkit-user-select:none;user-select:none;touch-action:none}
+#boot{position:absolute;inset:0;background:#f4f4f4;z-index:20}
+#boot .f{position:absolute;inset:0;opacity:0;transition:opacity .7s}#boot .f img{position:absolute;left:50%;top:0;height:1080px;transform:translateX(-50%)}
+#boot .skip{position:absolute;right:130px;bottom:50px;color:#aaa;font-size:22px}
+#title{position:absolute;left:960px;top:0;height:1080px}
+#cover{position:absolute;left:960px;top:800px;width:1237px;height:280px;background:linear-gradient(90deg,#f4f4f4 52%,rgba(244,244,244,0) 86%)}
+.bar{position:absolute;left:150px;width:900px;height:44px;background:linear-gradient(90deg,rgba(150,150,150,.55),rgba(170,170,170,.28) 70%,rgba(170,170,170,0));color:#222;font-size:27px;letter-spacing:15px;line-height:44px;padding-left:58px;box-sizing:border-box;opacity:0;transform:translateX(-40px);transition:opacity .5s,transform .5s,color .2s}
+.bar.in{opacity:1;transform:none}.bar:before{content:"";position:absolute;left:8px;top:8px;width:28px;height:28px;background:#b9b9b9;border:2px solid #8d8d8d;box-sizing:border-box;transition:background .2s,box-shadow .2s}
+.bar.on{color:#000}.bar.on:before{background:#f08a1c;border-color:#5a3a12;box-shadow:0 0 14px #ffb04a}
+.bar small{letter-spacing:2px;font-size:20px;color:#666;margin-left:14px}
+#dim{position:absolute;inset:0;background:rgba(10,10,14,.86);opacity:0;transition:opacity .35s;pointer-events:none}
+#band{position:absolute;left:0;right:0;top:540px;height:0;background:rgba(16,16,22,.6);border-top:5px solid #7d7fd0;border-bottom:5px solid #7d7fd0;opacity:0;transition:top .35s,height .35s,opacity .2s;overflow:hidden}
+.open #dim{opacity:1}.open #band{top:236px;height:620px;opacity:1}
+#head{position:absolute;left:130px;top:150px;width:520px;height:70px;border-radius:40px;border:5px solid #6f71c8;background:linear-gradient(#15151c,#05050a);color:#fff;font-size:36px;letter-spacing:3px;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.open #head{opacity:1}
+#msg{position:absolute;left:330px;top:36px;right:200px;color:#eef0f6;font-size:36px}
+.r{display:flex;align-items:center;gap:26px;margin:7px 0;padding:5px 16px;border-radius:30px;animation:rin .35s both}
+@keyframes rin{from{opacity:0;transform:translateX(30px)}}
+.r .k{color:#a9b6e6;width:520px}.r.on{background:rgba(125,127,208,.18)}
+.pill{min-width:150px;padding:6px 22px;text-align:center;border-radius:30px;border:4px solid #23234a;background:#0b0b18;color:#8b8fb8;font-size:30px;position:relative}
+.r.on .pill.sel{border-color:#e03a22;background:linear-gradient(#4a0c08,#1a0303);color:#fff;box-shadow:0 0 16px rgba(224,58,34,.55)}
+.r.on .pill.sel:after{content:"";position:absolute;right:-6px;top:-10px;width:18px;height:18px;border-radius:50%;background:radial-gradient(#fff3b0,#ff9a1f 55%,rgba(255,154,31,0) 72%);animation:tw 1s infinite}
+@keyframes tw{50%{transform:scale(1.5);opacity:.6}}
+.pill.sel{border-color:#6f71c8;color:#fff}
+#hint{position:absolute;right:130px;bottom:50px;color:#444;font-size:28px;display:flex;gap:30px}.open #hint{color:#cfd4e6}
+#hint b{display:inline-block;width:40px;height:40px;line-height:40px;border-radius:50%;text-align:center;border:3px solid #6f71c8;margin-right:8px}
+#tag{position:absolute;left:20px;top:12px;color:#999;font-size:19px}
+/* smooth menus: the highlight glides instead of jumping */.r,.row,.it,.bar{transition:background-color .16s,color .16s,border-color .16s,box-shadow .16s,transform .16s,opacity .16s}#rows,#page,#msg{scroll-behavior:smooth}
+</style></head><body>
+<div id="s">
+ <img id="title"><div id="cover"></div><div id="bars"></div>
+ <div id="dim"></div><div id="head"></div><div id="band"><div id="msg"></div></div>
+ <div id="hint"><span><b>A</b>Confirm</span><span><b>B</b>Back</span></div>
+ <div id="boot"><div class="skip">any button skips</div></div>
+</div>
+<script>
+const A=window.Android||{frame:n=>'kh1-frames/v2/frame_'+n+'.jpg',get:k=>0,set:(k,v)=>{},play:m=>{},info:w=>'(on the phone)'};const pic=n=>A.frame(n), S=document.getElementById('s'), $=id=>document.getElementById(id);
+function fit(){S.style.transform='scale('+Math.min(innerWidth/2340,innerHeight/1080)+')'}fit();onresize=fit;
+$('title').src=pic('01800');
+// SOUNDS: the game's own first (A.snd: files in the app's folder, cut from his disc's sound); the made tone only when a file is missing
+let ac;function tone(f0,f1,t,type,v){try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f0,ac.currentTime);o.frequency.exponentialRampToValueAtTime(f1,ac.currentTime+t);g.gain.setValueAtTime(v||.1,ac.currentTime);g.gain.exponentialRampToValueAtTime(.001,ac.currentTime+t);o.connect(g).connect(ac.destination);o.start();o.stop(ac.currentTime+t)}catch(e){}}
+const snd={move:()=>{if(!(A.snd&&A.snd('move')))tone(1250,1250,.07,'square',.04)},ok:()=>{if(!(A.snd&&A.snd('ok'))){tone(1000,1500,.1,'triangle',.1);setTimeout(()=>tone(1500,2000,.16,'triangle',.08),70)}},back:()=>{if(!(A.snd&&A.snd('back')))tone(900,500,.14,'triangle',.09)}};
+// BOOT: the game's own screens in its own order, then its title
+const boot=$('boot'),seq=[['00200',1700],['00500',1700],['00800',1700],['01100',2200],['01400',900]];let bi=-1,bt,booted=false;
+function edge(i,d){try{const c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;const x=c.getContext('2d');x.drawImage(i,0,0);const av=X=>{const p=x.getImageData(X,0,2,c.height).data;let r=0,g=0,b=0,n=p.length/4;for(let k=0;k<p.length;k+=4){r+=p[k];g+=p[k+1];b+=p[k+2]}return 'rgb('+[r/n|0,g/n|0,b/n|0]+')'},L=av(1),R=av(c.width-3);d.style.background='linear-gradient(90deg,'+L+' 0,'+L+' 20%,'+R+' 80%,'+R+' 100%)'}catch(e){}}
+function fr(src){const d=document.createElement('div');d.className='f';const i=new Image();i.onload=()=>edge(i,d);i.src=src;d.appendChild(i);return d}
+// THE ANIMATED BOOT: when the app has the game's own boot as a film (A.bootVideo), it plays UNDER this page with its own sound; the page is
+// see-through and shows nothing of its own until the film ends or a press.
+const V=!!(window.Android&&A.bootVideo&&A.bootVideo());
+function clear(on){const c=on?'transparent':'';document.documentElement.style.background=document.body.style.background=S.style.background=boot.style.background=c;[...S.children].forEach(e=>{if(e!==boot)e.style.visibility=on?'hidden':''})}
+if(V)clear(true);else seq.forEach(q=>{q[2]=fr(pic(q[0]));boot.appendChild(q[2])});
+function step(){if(booted||V)return;if(bi>=0)seq[bi][2].style.opacity=0;bi++;if(bi>=seq.length)return endBoot();seq[bi][2].style.opacity=1;bt=setTimeout(step,seq[bi][1])}
+function endBoot(){if(booted)return;if(V){clear(false);A.bootEnd()}booted=true;clearTimeout(bt);boot.style.transition='opacity .9s';boot.style.opacity=0;setTimeout(()=>boot.remove(),900);bars.forEach((e,i)=>setTimeout(()=>e.classList.add('in'),200+i*110));sel(0,true)}
+// TITLE MENU: the game's own bar style (frame 1800: "NEW GAME" / "LOAD"), our lines added in that style
+const menu=[['CONTINUE','from your save'],['NEW GAME',''],['LOAD',''],['CONFIG',''],['CUSTOMIZE','mods · cheats'],['JOURNAL','progress · scenes'],['ABOUT','']],bars=[];
+menu.forEach((m,i)=>{const e=document.createElement('div');e.className='bar';e.style.top=(560+i*66)+'px';e.innerHTML=m[0]+(m[1]?'<small>'+m[1]+'</small>':'');e.onclick=ev=>{ev.stopPropagation();if(cur==i&&!open)go();else if(!open)sel(i)};$('bars').appendChild(e);bars.push(e)});
+let cur=0,open=false,prow=0,pcol=[];
+function sel(i,quiet){cur=(i+menu.length)%menu.length;bars.forEach((e,k)=>e.classList.toggle('on',k==cur));if(!quiet)snd.move()}
+// SUB-MENUS: the game's own band and pills (frames 2000 / 4000). Each row: label, its choices, which one is set.
+const pages={
+ // a row: [label, text] or [label, choices, settings key] (changes at once) or [label, text, what A.play starts]
+ 'CONTINUE':[['Newest auto-save',A.info('quick')],['Start from it','press A','continue']],
+ 'NEW GAME':[['Open the game\u2019s own title menu','press A','title'],['Your saves are not touched','a card copy is made before every start']],
+ 'LOAD':[['Open the game\u2019s own LOAD','press A','title'],['Your memory card',A.info('card')],['Card copies',A.info('copies')]],
+ 'CONFIG':[['Picture (lines drawn)','448 \u00b7 bigger is locked until it runs at full speed'],['Smooth edges',['OFF','ON'],'edges'],['Game sound',['ON','MUTED'],'sound'],['Auto-save',['OFF','1 MIN','3 MIN','5 MIN','10 MIN'],'autosave'],['Full screen',['4:3','FULL SCREEN'],'full'],['Scene skip \u00b7 START then \u25b3',['OFF','ON'],'skip'],['Frame smoothing',['ON','OFF'],'smooth']],
+ 'CUSTOMIZE':[['Infinite HP',['OFF','ON'],'infhp'],['Infinite MP',['OFF','ON'],'infmp'],['Mods','none yet'],['Play as bosses and party members','LATER'],['Heartless spawner','LATER'],['Endless combo','LATER'],['Warp to any room','LATER'],['No gravity \u00b7 glide everywhere','LATER'],['OURS: munny and EXP multiplier \u00b7 all abilities','LATER']],
+ 'JOURNAL':[['Progress','LATER'],['Scene select','LATER'],['Trinities \u00b7 Dalmatians \u00b7 Ansem\u2019s Report','LATER']],
+ 'ABOUT':[['Version',A.info('version')],['Your disc',A.info('disc')],(()=>{const r=['Phone speed now',''];Object.defineProperty(r,1,{get:()=>A.info('heat')});return r})(),['This launcher','THE OASiS \u00b7 for this phone only']]};
+const isSet=r=>Array.isArray(r[1]);
+// SMOOTH MENUS (his word 2026-12-23: "the screen flashes and show every thing every time i scroll ... they should be smooth scrolling"). The page
+// used to rebuild every row on every move, so each move replayed the rows' arrival and blinked. Now a move only changes what really changed
+// (the highlight, one value), the rows stay, and the chosen row glides into view. A page is rebuilt whole only when it opens.
+function patchRows(box,html,full){const key=menu[cur][0],t=document.createElement('div');t.innerHTML=html;const a=[...box.children],b=[...t.children];
+ if(full||patchRows.k!==key||a.length!=b.length)box.innerHTML=html;else b.forEach((n,i)=>{const o=a[i];if(o.innerHTML!=n.innerHTML)o.innerHTML=n.innerHTML;if(o.className!=n.className){const on=n.classList.contains('on');o.classList.toggle('on',on)}});
+ patchRows.k=key;const s=box.querySelector('.on');if(s&&s.scrollIntoView)s.scrollIntoView({block:'nearest',behavior:'smooth'})}
+function draw(){const p=pages[menu[cur][0]];$('head').textContent=menu[cur][0];patchRows($('msg'),p.map((r,k)=>'<div class="r'+(k==prow?' on':'')+'" style="animation-delay:'+k*.05+'s"><span class="k">'+r[0]+'</span>'+(isSet(r)?r[1].map((c,j)=>'<span class="pill'+(j==A.get(r[2])?' sel':'')+'">'+c+'</span>').join(''):'<span>'+r[1]+'</span>')+'</div>').join(''),false)}
+function go(){open=true;prow=0;draw();S.classList.add('open');snd.ok()}
+function closePage(){if(!open)return;open=false;S.classList.remove('open');snd.back()}
+function act(k){if(!booted){endBoot();return}const p=open&&pages[menu[cur][0]];
+ if(k=='up'){if(open){prow=Math.max(0,prow-1);draw();snd.move()}else sel(cur-1)}
+ if(k=='down'){if(open){prow=Math.min(p.length-1,prow+1);draw();snd.move()}else sel(cur+1)}
+ if((k=='left'||k=='right')&&open&&isSet(p[prow])){const r=p[prow],n=r[1].length;A.set(r[2],(A.get(r[2])+(k=='left'?-1:1)+n)%n);draw();snd.move()}
+ if(k=='ok'){if(!open)go();else{const r=p[prow];if(isSet(r)){const n=r[1].length;A.set(r[2],(A.get(r[2])+1)%n);draw();snd.move()}else if(r[2]){snd.ok();setTimeout(()=>A.play(r[2]),350)}else snd.move()}}if(k=='back')closePage()}
+onkeydown=e=>{const m={ArrowUp:'up',ArrowDown:'down',ArrowLeft:'left',ArrowRight:'right',Enter:'ok',' ':'ok',Backspace:'back',Escape:'back'}[e.key];if(m){e.preventDefault();act(m)}};
+S.onclick=()=>{if(!booted)endBoot();else if(open)closePage()};$('msg').onclick=e=>{e.stopPropagation();const r=e.target.closest('.r');if(r){prow=[...$('msg').querySelectorAll('.r')].indexOf(r);draw();act('ok')}};
+// a pad control held from the start (a wheel, a throttle) must be seen at rest before it counts
+let last={ok:true,back:true,up:true,down:true,left:true,right:true};(function poll(){const g=(navigator.getGamepads&&[...navigator.getGamepads()].find(x=>x));if(g){const B=n=>g.buttons[n]&&g.buttons[n].pressed,b={ok:B(0),back:B(1),up:B(12)||g.axes[1]<-.6,down:B(13)||g.axes[1]>.6,left:B(14)||g.axes[0]<-.6,right:B(15)||g.axes[0]>.6};for(const k in b){if(b[k]&&!last[k])act(k);last[k]=b[k]}}requestAnimationFrame(poll)})();
+setTimeout(step,300);
+</script></body></html>
