@@ -27,6 +27,7 @@ import java.util.zip.CRC32
  * The pack is written to files/pack-new and only takes the place of files/pack when EVERY file's CRC matched and the list of contents is
  * there; a broken or stopped copy changes nothing. Saves and the memory card are never touched.
  * Plain look on purpose for this first version (our own screen, not the game's art); it works by touch and by gamepad (focus + A).
+ *   3. a FULL build has the stream inside the app itself and unpacks it on the first start (see onCreate).
  * A test can start it with: am start -n com.oasis.sotc/.DataSetup --es file <name of a data file in the app's own folder> | --ez wifi true
  */
 class DataSetup : Activity() {
@@ -41,8 +42,8 @@ class DataSetup : Activity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)   // a copy of several GB must not stop because the screen slept
-        val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER; setBackgroundColor(0xFF101014.toInt()); setPadding(80, 30, 80, 30) }
-        fun text(t: String, size: Float, color: Int) = TextView(this).apply { text = t; textSize = size; setTextColor(color); gravity = Gravity.CENTER; setPadding(0, 10, 0, 10) }
+        val box = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; gravity = Gravity.CENTER; setBackgroundColor(0xFF101014.toInt()); setPadding(80, 30, 80, 30); fitsSystemWindows = true }   // clear of the navigation bar: a line ran under it (2026-12-25)
+        fun text(t: String, size: Float, color: Int) = TextView(this).apply { text = t; maxWidth = 1500; textSize = size; setTextColor(color); gravity = Gravity.CENTER; setPadding(0, 10, 0, 10) }
         box.addView(text("Get game data", 26f, 0xFFFFFFFF.toInt()))
         box.addView(text("This app holds no game. Bring in the data made from your own disc on your PC. It is copied once; after that the game starts on its own.", 14f, 0xFFB0B0B8.toInt()))
         fun button(t: String, f: () -> Unit) = Button(this).apply { text = t; textSize = 16f; isAllCaps = false; setOnClickListener { if (!busy) f() } }.also { buttons.add(it); box.addView(it, LinearLayout.LayoutParams(900, LinearLayout.LayoutParams.WRAP_CONTENT).apply { topMargin = 14 }) }
@@ -55,6 +56,10 @@ class DataSetup : Activity() {
         setContentView(box)
         buttons[0].requestFocus()
         intent.getStringExtra("file")?.let { n -> run("Reading " + n) { File(Settings.dir(this), File(n).name).inputStream() } }
+        // A FULL build carries the game's data inside the app (assets/game.oasisdata, put there only by build-full.sh, for his own phones):
+        // with no data in the folder yet it is unpacked by itself, once, with no question. ("asset" = a test asking for it again.)
+        val inApp = try { assets.list("")?.contains("game.oasisdata") == true } catch (e: Exception) { false }
+        if (inApp && (!Settings.disc(this).exists() || intent.getBooleanExtra("asset", false))) run("Preparing the game (first start only)...") { assets.open("game.oasisdata") }
         if (intent.getBooleanExtra("wifi", false)) run("Looking for your PC on the home network...") { wifi() }
     }
 

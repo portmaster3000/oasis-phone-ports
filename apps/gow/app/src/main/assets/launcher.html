@@ -9,7 +9,7 @@
 html,body{margin:0;background:#000;overflow:hidden}
 #s{position:relative;width:2340px;height:1080px;overflow:hidden;transform-origin:0 0;background:#3a0a00;cursor:pointer;user-select:none;font-family:Georgia,"Times New Roman",serif;font-variant:small-caps;font-weight:bold}
 .full{position:absolute;inset:0}
-#fire{position:absolute;left:0;top:0;width:1400px;height:1080px;-webkit-mask-image:linear-gradient(90deg,#000 70%,transparent);mask-image:linear-gradient(90deg,#000 70%,transparent)}
+#fire{position:absolute;left:0;top:0;width:1100px;height:1080px;-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
 #kr{position:absolute;right:0;top:0;width:1440px;height:1080px}
 .roll{position:absolute;left:0;width:2340px;height:686px;mix-blend-mode:screen;opacity:.3;animation:roll 7s linear infinite;-webkit-mask-image:linear-gradient(180deg,transparent,#000 35%,#000 65%,transparent);mask-image:linear-gradient(180deg,transparent,#000 35%,#000 65%,transparent)}
 .roll.b{animation-duration:11s;opacity:.22;transform:scaleX(-1)}
@@ -41,8 +41,8 @@ canvas#emb{position:absolute;inset:0;pointer-events:none}
 .note{position:absolute;font-family:Consolas,monospace;font-variant:normal;font-weight:normal;font-size:19px;color:#fff;background:rgba(0,0,0,.72);border:1px solid #ff5a3c;padding:3px 10px;text-shadow:none;letter-spacing:0}
 #head{position:absolute;left:120px;top:70px;width:1180px;text-align:center;font-size:64px;color:#f0b071;text-shadow:3px 4px 0 #3a0e00,0 0 22px rgba(255,120,30,.5);display:none}
 .sub #head{display:block}.sub #logo{display:none}.sub #list{top:212px;height:564px}.sub #glow{top:440px}.sub .tip{top:442px}
-.sub #kr{opacity:.0;transition:opacity .5s}#kr{transition:opacity .5s}
-.sub #list,.sub .rule,.sub #desc,.sub #head,.sub #glow{left:580px}.sub #tl{left:592px}.sub #tr{left:1604px}
+#kr{transition:opacity .5s}.sub #sel{display:none}
+
 .val{color:#e9a36a;margin-left:26px}
 #boot{position:absolute;inset:0;background:#000;z-index:20}
 #boot img{position:absolute;left:248px;top:0;width:1843px;height:1080px;opacity:0;transition:opacity 1.1s}
